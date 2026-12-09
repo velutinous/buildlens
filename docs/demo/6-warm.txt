@@ -1,0 +1,61 @@
+BuildLens comparison (warm builds, webpack)
+  base  e457c48  Add header component
+  head  4bcf6d8  Import date helpers from the utils barrel
+  7 + 7 measured builds, interleaved; thresholds 50 ms and 3%
+
+Verdict: REGRESSION
+
+Metrics  (median, robust spread, change, 95% interval)
+  Total build (process wall time)          547 ms    ±12.9%  → 707 ms    ±10.1%  +160 ms    [+100 ms, +256 ms]
+  Compilation (run to done)                164 ms    ±11.3%  → 298 ms    ±12.1%  +134 ms    [+96 ms, +173 ms]
+  Load webpack                             3 ms      ±12.8%  → 3 ms      ±10.3%  +1 ms      [-1 ms, +1 ms]
+  Load config                              0 ms      ±15.1%  → 1 ms      ±28.1%  +0 ms      [-0 ms, +0 ms]
+  Create compiler (incl. cache restore)    265 ms    ±12.6%  → 290 ms    ±13.8%  +25 ms     [-45 ms, +65 ms]
+  Persist cache on close                   1 ms      ±33.3%  → 1 ms      ±17.1%  -0 ms      [-0 ms, +0 ms]
+  User CPU time                            541 ms    ±10.1%  → 764 ms    ±3.4%   +223 ms    [+156 ms, +310 ms]
+  System CPU time                          75 ms     ±21.8%  → 100 ms    ±25.2%  +25 ms     [-8 ms, +64 ms]
+  Peak memory (max RSS, MB)                100 MB    ±0.6%   → 122 MB    ±0.8%   +23 MB     [22, 23]
+
+Phases  (compiler hook timestamps; nested phases overlap their parents)
+  compile                  155 ms    → 286 ms    +131 ms
+  make                     78 ms     → 173 ms    +95 ms
+  finish-modules           5 ms      → 24 ms     +19 ms
+  seal                     49 ms     → 66 ms     +17 ms
+  optimize-dependencies    6 ms      → 15 ms     +9 ms
+  optimize                 10 ms     → 13 ms     +2 ms
+  ids                      1 ms      → 2 ms      +1 ms
+  code-generation          2 ms      → 2 ms      +0 ms
+  hash                     4 ms      → 4 ms      -0 ms
+  process-assets           8 ms      → 8 ms      +0 ms
+  emit                     4 ms      → 7 ms      +3 ms
+    assets:optimize-size   4 ms      → 4 ms      -0 ms
+    assets:optimize-hash   3 ms      → 4 ms      +0 ms
+
+Persistent cache  (observed lookups)
+  hits 193/193 → 1395/1396; modules rebuilt 0 → 0
+
+Dependency graph  +401 / -0 modules, +402 / -0 edges
+
+Findings
+  ▲ 401 new modules via ./src/utils/index.js [measured]
+    ./src/index.js now imports ./utils/index.js, which pulled 401 module(s) into the build; they account for 0 ms of concurrency-adjusted module build time.
+    - 401 module(s) entered the graph through ./src/index.js → ./src/utils/index.js (line 1:0-46).
+    - Concurrency-adjusted build time of these modules: 0 ms per build (median). Each instant of the build is shared among the modules building at that moment, so this is a measured share of wall time, not CPU time.
+    - They add 511.7 KiB of source to the graph.
+    - src/index.js changed between the two revisions (M).
+    - ./src/utils/index.js re-exports 401 modules (harmony side effect evaluation), the shape of a barrel file.
+    file: src/index.js:1 (M in diff)
+    suggestion: Import the specific module instead of the barrel ./src/utils/index.js, or declare the code side-effect free ("sideEffects": false in package.json, or a module rule). With webpack 5.113 the BuildLens demo confirmed that this stops webpack from building unused re-exported modules; verify on your version with another comparison.
+  ▲ ./src/index.js takes longer to build [measured]
+    Measured per-module time rose by +34 ms (67%).
+    - Median build interval (buildModule → succeedModule) 51 ms → 85 ms (+34 ms, p=0.001).
+    - src/index.js changed between the revisions.
+    - Module size 413 → 414 bytes.
+    file: src/index.js (M in diff)
+  ▲ phase "make" got slower by +95 ms [measured]
+    Measured from compiler hook timestamps across 7+7 builds.
+    - Median 78 ms → 173 ms (+95 ms, 95% interval +77 ms to +101 ms).
+  ▲ Peak memory rose by 23 MB [measured]
+    Median max RSS of the build process 100 MB → 122 MB.
+
+Report: docs/demo/6-warm/report.html

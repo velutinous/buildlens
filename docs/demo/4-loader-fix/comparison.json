@@ -1,0 +1,5777 @@
+{
+ "schema": "buildlens/comparison@1",
+ "createdAt": "2026-12-07T07:23:15.160Z",
+ "kind": "cold",
+ "thresholds": {
+  "minAbsMs": 50,
+  "minRelPct": 3,
+  "alpha": 0.05,
+  "minSamples": 3,
+  "noisyRcv": 0.1
+ },
+ "adapter": "webpack",
+ "base": {
+  "label": "a7c921c",
+  "rev": {
+   "sha": "a7c921c23e8382c0b0801ccd0f5157359a7cbf5d",
+   "short": "a7c921c",
+   "subject": "Import formatDate directly",
+   "date": "2026-11-07T10:00:00+00:00",
+   "spec": "a7c921c23e8382c0b0801ccd0f5157359a7cbf5d",
+   "install": {
+    "skipped": false,
+    "command": "npm ci --no-audit --no-fund --ignore-scripts",
+    "wallMs": 1516
+   }
+  },
+  "env": {
+   "machine": {
+    "platform": "linux",
+    "arch": "x64",
+    "osRelease": "6.18.44-fc-v1252",
+    "osVersion": "#1 SMP PREEMPT_DYNAMIC @0",
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cpuCount": 4,
+    "availableParallelism": 4,
+    "totalMemMb": 16087,
+    "node": "v22.23.5"
+   },
+   "fingerprint": "107346d6f859",
+   "warnings": []
+  },
+  "project": {
+   "lockfiles": {
+    "package-lock.json": "bd36b4aa919d37cb"
+   },
+   "toolVersions": {
+    "webpack": "5.113.0",
+    "webpack-cli": null
+   },
+   "configPath": "webpack.config.js",
+   "configHash": "5f3ddfe49e392950"
+  },
+  "notes": [],
+  "samples": 7,
+  "okSamples": 7,
+  "warmups": 1,
+  "failures": [],
+  "tool": {
+   "name": "webpack",
+   "version": "5.113.0"
+  },
+  "options": {
+   "mode": "production",
+   "target": "web",
+   "devtool": "false",
+   "parallelism": 100,
+   "cache": {
+    "type": "filesystem",
+    "name": "default-production"
+   },
+   "entry": [
+    "main"
+   ],
+   "minimize": true,
+   "minimizers": [
+    "(webpack default)"
+   ],
+   "sideEffects": true,
+   "concatenateModules": true,
+   "splitChunks": true,
+   "plugins": [],
+   "rules": [
+    {
+     "test": "/\\.js$/",
+     "loaders": [
+      "loaders/i18n-extract.js"
+     ]
+    }
+   ],
+   "resolveExtensions": []
+  },
+  "overrides": {
+   "profile": true,
+   "outputPath": "(isolated temp dir)",
+   "cacheDirectory": "(isolated per side)"
+  },
+  "cacheType": "filesystem",
+  "counts": {
+   "modules": 64,
+   "built": 64,
+   "cached": 0,
+   "errors": 0,
+   "warnings": 0,
+   "assets": 1,
+   "assetBytes": 9658
+  }
+ },
+ "head": {
+  "label": "950ac6b",
+  "rev": {
+   "sha": "950ac6bb325cef02a4eafc7888becebd332cd66c",
+   "short": "950ac6b",
+   "subject": "Limit the i18n loader to components",
+   "date": "2026-11-08T10:00:00+00:00",
+   "spec": "950ac6bb325cef02a4eafc7888becebd332cd66c",
+   "install": {
+    "skipped": false,
+    "command": "npm ci --no-audit --no-fund --ignore-scripts",
+    "wallMs": 1352
+   }
+  },
+  "env": {
+   "machine": {
+    "platform": "linux",
+    "arch": "x64",
+    "osRelease": "6.18.44-fc-v1252",
+    "osVersion": "#1 SMP PREEMPT_DYNAMIC @0",
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cpuCount": 4,
+    "availableParallelism": 4,
+    "totalMemMb": 16087,
+    "node": "v22.23.5"
+   },
+   "fingerprint": "107346d6f859",
+   "warnings": []
+  },
+  "project": {
+   "lockfiles": {
+    "package-lock.json": "bd36b4aa919d37cb"
+   },
+   "toolVersions": {
+    "webpack": "5.113.0",
+    "webpack-cli": null
+   },
+   "configPath": "webpack.config.js",
+   "configHash": "5defa31e498bb7e0"
+  },
+  "notes": [],
+  "samples": 7,
+  "okSamples": 7,
+  "warmups": 1,
+  "failures": [],
+  "tool": {
+   "name": "webpack",
+   "version": "5.113.0"
+  },
+  "options": {
+   "mode": "production",
+   "target": "web",
+   "devtool": "false",
+   "parallelism": 100,
+   "cache": {
+    "type": "filesystem",
+    "name": "default-production"
+   },
+   "entry": [
+    "main"
+   ],
+   "minimize": true,
+   "minimizers": [
+    "(webpack default)"
+   ],
+   "sideEffects": true,
+   "concatenateModules": true,
+   "splitChunks": true,
+   "plugins": [],
+   "rules": [
+    {
+     "test": "/\\.js$/",
+     "include": "./src/components",
+     "loaders": [
+      "loaders/i18n-extract.js"
+     ]
+    }
+   ],
+   "resolveExtensions": []
+  },
+  "overrides": {
+   "profile": true,
+   "outputPath": "(isolated temp dir)",
+   "cacheDirectory": "(isolated per side)"
+  },
+  "cacheType": "filesystem",
+  "counts": {
+   "modules": 64,
+   "built": 64,
+   "cached": 0,
+   "errors": 0,
+   "warnings": 0,
+   "assets": 1,
+   "assetBytes": 9658
+  }
+ },
+ "metrics": [
+  {
+   "key": "wallMs",
+   "label": "Total build (process wall time)",
+   "unit": "ms",
+   "primary": true,
+   "base": {
+    "n": 7,
+    "mean": 1096.542857142857,
+    "median": 1081.52,
+    "sd": 27.313915082661772,
+    "cv": 0.024909117691788794,
+    "mad": 13.210000000000036,
+    "rcv": 0.01810890783341968,
+    "min": 1068.31,
+    "max": 1134.9,
+    "q1": 1077.825,
+    "q3": 1117.71,
+    "values": [
+     1068.31,
+     1081.52,
+     1076.41,
+     1134.9,
+     1079.24,
+     1103.9,
+     1131.52
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 996.7157142857144,
+    "median": 1004.79,
+    "sd": 53.34710578127081,
+    "cv": 0.053522890245090035,
+    "mad": 19.269999999999982,
+    "rcv": 0.02843350550861371,
+    "min": 920.73,
+    "max": 1082.44,
+    "q1": 965.035,
+    "q3": 1019.49,
+    "values": [
+     1020.88,
+     985.52,
+     1082.44,
+     944.55,
+     1018.1,
+     920.73,
+     1004.79
+    ]
+   },
+   "notes": [],
+   "delta": -76.73000000000002,
+   "relPct": -7.094644574302834,
+   "ci": {
+    "low": -159.35000000000014,
+    "high": -55.530000000000086,
+    "level": 0.95
+   },
+   "p": 0.006993006993006993,
+   "exactP": true,
+   "materialBoundMs": 50,
+   "verdict": "improvement"
+  },
+  {
+   "key": "inProcess.buildMs",
+   "label": "Compilation (run to done)",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 619.9171428571428,
+    "median": 626.57,
+    "sd": 39.568534516829445,
+    "cv": 0.0638287470716838,
+    "mad": 38.74000000000001,
+    "rcv": 0.0916672103675567,
+    "min": 568.35,
+    "max": 670.2,
+    "q1": 589.6600000000001,
+    "q3": 647.49,
+    "values": [
+     591.49,
+     568.35,
+     587.83,
+     626.57,
+     627.44,
+     670.2,
+     667.54
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 533.9357142857143,
+    "median": 529.02,
+    "sd": 27.591010527067702,
+    "cv": 0.05167477991986031,
+    "mad": 23.82000000000005,
+    "rcv": 0.0667565158217082,
+    "min": 502.29,
+    "max": 577.93,
+    "q1": 513.4,
+    "q3": 550.755,
+    "values": [
+     503.69,
+     548.67,
+     577.93,
+     523.11,
+     502.29,
+     529.02,
+     552.84
+    ]
+   },
+   "notes": [],
+   "delta": -97.55000000000007,
+   "relPct": -15.5688909459438,
+   "ci": {
+    "low": -144.42999999999995,
+    "high": -38.64999999999998,
+    "level": 0.95
+   },
+   "p": 0.0011655011655011655,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "improvement"
+  },
+  {
+   "key": "inProcess.startupMs",
+   "label": "Load webpack",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 3.334285714285715,
+    "median": 3.33,
+    "sd": 0.7514620669702751,
+    "cv": 0.22537422745466684,
+    "mad": 0.20999999999999996,
+    "rcv": 0.09349729729729728,
+    "min": 2.49,
+    "max": 4.78,
+    "q1": 2.885,
+    "q3": 3.4850000000000003,
+    "values": [
+     3.33,
+     2.63,
+     3.43,
+     3.54,
+     3.14,
+     2.49,
+     4.78
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 2.7257142857142855,
+    "median": 2.55,
+    "sd": 0.5121802138198737,
+    "cv": 0.18790678704083416,
+    "mad": 0.25,
+    "rcv": 0.1453529411764706,
+    "min": 2.24,
+    "max": 3.5,
+    "q1": 2.33,
+    "q3": 3.065,
+    "values": [
+     2.3,
+     2.55,
+     3.5,
+     2.36,
+     2.78,
+     2.24,
+     3.35
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 14.5%); small changes cannot be resolved.",
+    "The 95% interval for the change [-1 ms, +0 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": -0.7800000000000002,
+   "relPct": -23.423423423423433,
+   "ci": {
+    "low": -1.1800000000000002,
+    "high": 0.20999999999999996,
+    "level": 0.95
+   },
+   "p": 0.1282051282051282,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "inProcess.configMs",
+   "label": "Load config",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 0.6,
+    "median": 0.56,
+    "sd": 0.1408308678285174,
+    "cv": 0.234718113047529,
+    "mad": 0.09999999999999998,
+    "rcv": 0.2647499999999999,
+    "min": 0.45,
+    "max": 0.78,
+    "q1": 0.485,
+    "q3": 0.72,
+    "values": [
+     0.66,
+     0.45,
+     0.78,
+     0.78,
+     0.56,
+     0.48,
+     0.49
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 0.72,
+    "median": 0.52,
+    "sd": 0.47815618090048084,
+    "cv": 0.6641058068062234,
+    "mad": 0.07,
+    "rcv": 0.19958076923076923,
+    "min": 0.45,
+    "max": 1.78,
+    "q1": 0.47,
+    "q3": 0.675,
+    "values": [
+     0.48,
+     0.52,
+     0.73,
+     0.46,
+     0.62,
+     0.45,
+     1.78
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 26.5%); small changes cannot be resolved.",
+    "The 95% interval for the change [0 ms, +0 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": -0.040000000000000036,
+   "relPct": -7.142857142857148,
+   "ci": {
+    "low": -0.30000000000000004,
+    "high": 0.24,
+    "level": 0.95
+   },
+   "p": 0.7808857808857809,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "inProcess.compilerCreateMs",
+   "label": "Create compiler (incl. cache restore)",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 276.4242857142857,
+    "median": 278.29,
+    "sd": 31.088123057497306,
+    "cv": 0.11246523791194755,
+    "mad": 14.230000000000018,
+    "rcv": 0.07581083761543722,
+    "min": 243.99,
+    "max": 333.85,
+    "q1": 254.065,
+    "q3": 285.355,
+    "values": [
+     291.93,
+     333.85,
+     264.06,
+     278.29,
+     278.78,
+     244.07,
+     243.99
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 269.55285714285714,
+    "median": 272.27,
+    "sd": 41.558399758366434,
+    "cv": 0.15417532649762042,
+    "mad": 40.03999999999999,
+    "rcv": 0.21803101333235386,
+    "min": 224.52,
+    "max": 326.82,
+    "q1": 233.14499999999998,
+    "q3": 298.485,
+    "values": [
+     317.47,
+     234.06,
+     272.27,
+     232.23,
+     326.82,
+     224.52,
+     279.5
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 21.8%); small changes cannot be resolved.",
+    "The change is not statistically distinguishable from noise (p=0.620, 95% interval [-58 ms, +53 ms])."
+   ],
+   "delta": -6.020000000000039,
+   "relPct": -2.1632110388443846,
+   "ci": {
+    "low": -57.870000000000005,
+    "high": 53.410000000000025,
+    "level": 0.95
+   },
+   "p": 0.62004662004662,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "inconclusive"
+  },
+  {
+   "key": "inProcess.cacheFlushMs",
+   "label": "Persist cache on close",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 121.5142857142857,
+    "median": 121.67,
+    "sd": 15.425422584317165,
+    "cv": 0.1269432848462499,
+    "mad": 12.350000000000009,
+    "rcv": 0.150489931782691,
+    "min": 98.38,
+    "max": 137.75,
+    "q1": 110.83,
+    "q3": 135.57,
+    "values": [
+     111.38,
+     110.28,
+     137.12,
+     137.75,
+     98.38,
+     121.67,
+     134.02
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 117.36999999999999,
+    "median": 118.64,
+    "sd": 12.678714445873444,
+    "cv": 0.10802346805719899,
+    "mad": 9.749999999999986,
+    "rcv": 0.12184212744436934,
+    "min": 100.42,
+    "max": 133.96,
+    "q1": 107.34,
+    "q3": 126.945,
+    "values": [
+     125.5,
+     133.96,
+     128.39,
+     109.75,
+     118.64,
+     100.42,
+     104.93
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 15.0%); small changes cannot be resolved.",
+    "The change is not statistically distinguishable from noise (p=0.456, 95% interval [-29 ms, +17 ms])."
+   ],
+   "delta": -3.030000000000001,
+   "relPct": -2.490342730336156,
+   "ci": {
+    "low": -29.090000000000003,
+    "high": 17.00999999999999,
+    "level": 0.95
+   },
+   "p": 0.4557109557109557,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "inconclusive"
+  },
+  {
+   "key": "resource.userCpuMs",
+   "label": "User CPU time",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 1259.931142857143,
+    "median": 1253.591,
+    "sd": 38.60497379625483,
+    "cv": 0.030640542552754446,
+    "mad": 30.53099999999995,
+    "rcv": 0.03610847605000349,
+    "min": 1219.102,
+    "max": 1321.779,
+    "q1": 1232.7939999999999,
+    "q3": 1279.7289999999998,
+    "values": [
+     1219.102,
+     1242.528,
+     1253.591,
+     1321.779,
+     1257.781,
+     1223.06,
+     1301.677
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 1178.5222857142855,
+    "median": 1188.855,
+    "sd": 61.26392916639258,
+    "cv": 0.051983683218397,
+    "mad": 25.65300000000002,
+    "rcv": 0.03199140164275713,
+    "min": 1072.398,
+    "max": 1271.4,
+    "q1": 1155.691,
+    "q3": 1202.8105,
+    "values": [
+     1163.202,
+     1188.855,
+     1271.4,
+     1148.18,
+     1212.532,
+     1072.398,
+     1193.089
+    ]
+   },
+   "notes": [],
+   "delta": -64.73599999999988,
+   "relPct": -5.164044732293059,
+   "ci": {
+    "low": -153.49699999999984,
+    "high": -29.971000000000004,
+    "level": 0.95
+   },
+   "p": 0.011072261072261072,
+   "exactP": true,
+   "materialBoundMs": 37.60773,
+   "verdict": "improvement"
+  },
+  {
+   "key": "resource.systemCpuMs",
+   "label": "System CPU time",
+   "unit": "ms",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 180.8002857142857,
+    "median": 185.627,
+    "sd": 15.847953503152873,
+    "cv": 0.08765447156536582,
+    "mad": 10.77800000000002,
+    "rcv": 0.08608372057944172,
+    "min": 156.487,
+    "max": 205.436,
+    "q1": 171.567,
+    "q3": 187.459,
+    "values": [
+     185.899,
+     189.019,
+     168.285,
+     185.627,
+     156.487,
+     174.849,
+     205.436
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 155.65114285714284,
+    "median": 152.621,
+    "sd": 20.824901859941395,
+    "cv": 0.13379215518548784,
+    "mad": 16.365999999999985,
+    "rcv": 0.15898357106820146,
+    "min": 130.232,
+    "max": 190.465,
+    "q1": 141.199,
+    "q3": 166.921,
+    "values": [
+     152.621,
+     146.417,
+     164.855,
+     130.232,
+     135.981,
+     190.465,
+     168.987
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 15.9%); small changes cannot be resolved.",
+    "The change is not statistically distinguishable from noise (p=0.053, 95% interval [-50 ms, -3 ms])."
+   ],
+   "delta": -33.006,
+   "relPct": -17.780818523167426,
+   "ci": {
+    "low": -49.918000000000006,
+    "high": -3.430000000000007,
+    "level": 0.95
+   },
+   "p": 0.05303030303030303,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "inconclusive"
+  },
+  {
+   "key": "resource.maxRssMb",
+   "label": "Peak memory (max RSS, MB)",
+   "unit": "MB",
+   "primary": false,
+   "base": {
+    "n": 7,
+    "mean": 144.56417410714286,
+    "median": 144.49609375,
+    "sd": 0.5050649687662481,
+    "cv": 0.003493707703762913,
+    "mad": 0.39453125,
+    "rcv": 0.004048081965883593,
+    "min": 143.875,
+    "max": 145.3359375,
+    "q1": 144.23828125,
+    "q3": 144.8828125,
+    "values": [
+     144.91796875,
+     145.3359375,
+     144.375,
+     144.49609375,
+     144.1015625,
+     144.84765625,
+     143.875
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 131.40401785714286,
+    "median": 131.33984375,
+    "sd": 1.3003273129184538,
+    "cv": 0.009895643482774759,
+    "mad": 0.53125,
+    "rcv": 0.005996894982601196,
+    "min": 130.21875,
+    "max": 134.1328125,
+    "q1": 130.625,
+    "q3": 131.443359375,
+    "values": [
+     131.390625,
+     134.1328125,
+     130.80859375,
+     130.44140625,
+     131.33984375,
+     131.49609375,
+     130.21875
+    ]
+   },
+   "notes": [],
+   "delta": -13.15625,
+   "relPct": -9.104917412343543,
+   "ci": {
+    "low": -14.40625,
+    "high": -12.60546875,
+    "level": 0.95
+   },
+   "p": 0.0005827505827505828,
+   "exactP": true,
+   "materialBoundMs": 10,
+   "verdict": "improvement"
+  }
+ ],
+ "phases": [
+  {
+   "key": "compile",
+   "base": {
+    "n": 7,
+    "mean": 610.8442857142857,
+    "median": 618.29,
+    "sd": 39.44701841590517,
+    "cv": 0.06457786270322252,
+    "mad": 38.75,
+    "rcv": 0.09291877597890957,
+    "min": 557.61,
+    "max": 660.63,
+    "q1": 581.5799999999999,
+    "q3": 638.11,
+    "values": [
+     583.62,
+     557.61,
+     579.54,
+     618.29,
+     618.61,
+     660.63,
+     657.61
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 524.7471428571429,
+    "median": 520.54,
+    "sd": 27.540597738784175,
+    "cv": 0.05248355920306902,
+    "mad": 24.440000000000055,
+    "rcv": 0.06960991278287947,
+    "min": 492.92,
+    "max": 566.59,
+    "q1": 503.77500000000003,
+    "q3": 542.815,
+    "values": [
+     493.11,
+     540.65,
+     566.59,
+     514.44,
+     492.92,
+     520.54,
+     544.98
+    ]
+   },
+   "notes": [],
+   "delta": -97.75,
+   "relPct": -15.809733296673084,
+   "ci": {
+    "low": -143.16999999999996,
+    "high": -38.639999999999986,
+    "level": 0.95
+   },
+   "p": 0.0011655011655011655,
+   "exactP": true,
+   "materialBoundMs": 30.9145,
+   "verdict": "improvement"
+  },
+  {
+   "key": "make",
+   "base": {
+    "n": 7,
+    "mean": 267.18571428571425,
+    "median": 262.71,
+    "sd": 18.495833636383136,
+    "cv": 0.06922463532838687,
+    "mad": 4.699999999999989,
+    "rcv": 0.026524380495603454,
+    "min": 248.79,
+    "max": 306.45,
+    "q1": 258.525,
+    "q3": 267.65,
+    "values": [
+     266.79,
+     259.04,
+     258.01,
+     268.51,
+     262.71,
+     248.79,
+     306.45
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 203.5585714285714,
+    "median": 202.36,
+    "sd": 13.780677811790712,
+    "cv": 0.06769883338774729,
+    "mad": 6.159999999999997,
+    "rcv": 0.04513152796995451,
+    "min": 186.38,
+    "max": 229.14,
+    "q1": 195.78,
+    "q3": 207.735,
+    "values": [
+     206.95,
+     186.38,
+     229.14,
+     191.82,
+     202.36,
+     199.74,
+     208.52
+    ]
+   },
+   "notes": [],
+   "delta": -60.349999999999966,
+   "relPct": -22.972098511666847,
+   "ci": {
+    "low": -76.69,
+    "high": -49.48999999999998,
+    "level": 0.95
+   },
+   "p": 0.0005827505827505828,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "improvement"
+  },
+  {
+   "key": "finish-modules",
+   "base": {
+    "n": 7,
+    "mean": 6.53,
+    "median": 6.32,
+    "sd": 0.966126285741155,
+    "cv": 0.14795195800017688,
+    "mad": 0.5299999999999994,
+    "rcv": 0.1243319620253163,
+    "min": 5.59,
+    "max": 8.44,
+    "q1": 5.88,
+    "q3": 6.8,
+    "values": [
+     5.59,
+     5.76,
+     6.75,
+     6.32,
+     6.85,
+     6,
+     8.44
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 6.902857142857143,
+    "median": 6.42,
+    "sd": 1.2268212894266532,
+    "cv": 0.17772659408084795,
+    "mad": 0.5199999999999996,
+    "rcv": 0.12008598130841111,
+    "min": 5.53,
+    "max": 8.64,
+    "q1": 6.140000000000001,
+    "q3": 7.725,
+    "values": [
+     5.53,
+     6.38,
+     8.64,
+     8.52,
+     5.9,
+     6.93,
+     6.42
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 12.4%); small changes cannot be resolved.",
+    "The 95% interval for the change [-1 ms, +3 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": 0.09999999999999964,
+   "relPct": 1.5822784810126524,
+   "ci": {
+    "low": -0.8499999999999996,
+    "high": 2.5199999999999996,
+    "level": 0.95
+   },
+   "p": 0.534965034965035,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "seal",
+   "base": {
+    "n": 7,
+    "mean": 311.15714285714284,
+    "median": 319.85,
+    "sd": 39.051526950208455,
+    "cv": 0.12550419569875543,
+    "mad": 27.460000000000036,
+    "rcv": 0.127285277473816,
+    "min": 251.39,
+    "max": 377.89,
+    "q1": 291.53999999999996,
+    "q3": 322.94500000000005,
+    "values": [
+     290.69,
+     251.39,
+     292.39,
+     322.66,
+     323.23,
+     377.89,
+     319.85
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 289.3057142857143,
+    "median": 292.49,
+    "sd": 27.896850991430835,
+    "cv": 0.09642689243213597,
+    "mad": 14.95999999999998,
+    "rcv": 0.07583061301241056,
+    "min": 248.82,
+    "max": 324.54,
+    "q1": 273.15,
+    "q3": 306.495,
+    "values": [
+     248.82,
+     324.54,
+     305.54,
+     292.49,
+     254.93,
+     291.37,
+     307.45
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 12.7%); small changes cannot be resolved.",
+    "The change is not statistically distinguishable from noise (p=0.456, 95% interval [-68 ms, +15 ms])."
+   ],
+   "delta": -27.360000000000014,
+   "relPct": -8.554009692043149,
+   "ci": {
+    "low": -68.30000000000001,
+    "high": 15.102500000000157,
+    "level": 0.95
+   },
+   "p": 0.4557109557109557,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "inconclusive"
+  },
+  {
+   "key": "optimize-dependencies",
+   "base": {
+    "n": 7,
+    "mean": 5.6414285714285715,
+    "median": 5.04,
+    "sd": 1.2331589323282512,
+    "cv": 0.2185898335350154,
+    "mad": 0.45999999999999996,
+    "rcv": 0.13531666666666664,
+    "min": 4.58,
+    "max": 7.98,
+    "q1": 4.845,
+    "q3": 6.1,
+    "values": [
+     7.98,
+     4.68,
+     5.64,
+     5.01,
+     5.04,
+     4.58,
+     6.56
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 5.297142857142858,
+    "median": 4.96,
+    "sd": 0.9296184573202472,
+    "cv": 0.1754943150280941,
+    "mad": 0.3099999999999996,
+    "rcv": 0.09266249999999988,
+    "min": 4.33,
+    "max": 6.61,
+    "q1": 4.68,
+    "q3": 5.91,
+    "values": [
+     4.33,
+     4.65,
+     6.61,
+     6.58,
+     4.71,
+     5.24,
+     4.96
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 13.5%); small changes cannot be resolved.",
+    "The 95% interval for the change [-2 ms, +2 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": -0.08000000000000007,
+   "relPct": -1.5873015873015885,
+   "ci": {
+    "low": -1.8499999999999996,
+    "high": 1.5700000000000003,
+    "level": 0.95
+   },
+   "p": 0.7103729603729604,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "optimize",
+   "base": {
+    "n": 7,
+    "mean": 10.005714285714287,
+    "median": 9.57,
+    "sd": 1.381615686347656,
+    "cv": 0.1380826642551912,
+    "mad": 0.6500000000000004,
+    "rcv": 0.10069905956112858,
+    "min": 8.66,
+    "max": 12.73,
+    "q1": 9.16,
+    "q3": 10.379999999999999,
+    "values": [
+     9.57,
+     8.92,
+     10.7,
+     8.66,
+     10.06,
+     9.4,
+     12.73
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 9.787142857142857,
+    "median": 9.11,
+    "sd": 1.6885468534187842,
+    "cv": 0.17252704676589534,
+    "mad": 0.5700000000000003,
+    "rcv": 0.09276421514818885,
+    "min": 8.08,
+    "max": 12.31,
+    "q1": 8.774999999999999,
+    "q3": 10.73,
+    "values": [
+     8.08,
+     9.11,
+     12.31,
+     12.04,
+     8.54,
+     9.42,
+     9.01
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 10.1%); small changes cannot be resolved.",
+    "The 95% interval for the change [-2 ms, +3 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": -0.46000000000000085,
+   "relPct": -4.8066875653082635,
+   "ci": {
+    "low": -1.6899999999999995,
+    "high": 2.639999999999999,
+    "level": 0.95
+   },
+   "p": 0.534965034965035,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "ids",
+   "base": {
+    "n": 7,
+    "mean": 1.22,
+    "median": 1.13,
+    "sd": 0.21939310229205777,
+    "cv": 0.17983041171480146,
+    "mad": 0.04999999999999982,
+    "rcv": 0.0656017699115042,
+    "min": 1.05,
+    "max": 1.68,
+    "q1": 1.1,
+    "q3": 1.24,
+    "values": [
+     1.17,
+     1.05,
+     1.31,
+     1.08,
+     1.13,
+     1.12,
+     1.68
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 1.2385714285714287,
+    "median": 1.13,
+    "sd": 0.23814761328698159,
+    "cv": 0.19227604302293783,
+    "mad": 0.1100000000000001,
+    "rcv": 0.14432389380530988,
+    "min": 1,
+    "max": 1.59,
+    "q1": 1.08,
+    "q3": 1.395,
+    "values": [
+     1,
+     1.13,
+     1.55,
+     1.59,
+     1.1,
+     1.06,
+     1.24
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 14.4%); small changes cannot be resolved.",
+    "The 95% interval for the change [0 ms, +0 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": 0,
+   "relPct": 0,
+   "ci": {
+    "low": -0.20999999999999996,
+    "high": 0.42999999999999994,
+    "level": 0.95
+   },
+   "p": 0.9289044289044289,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "code-generation",
+   "base": {
+    "n": 7,
+    "mean": 24.732857142857142,
+    "median": 22.79,
+    "sd": 4.9036269375694905,
+    "cv": 0.198263666395116,
+    "mad": 1.240000000000002,
+    "rcv": 0.08066801228609052,
+    "min": 19.43,
+    "max": 33.68,
+    "q1": 22.130000000000003,
+    "q3": 26.485,
+    "values": [
+     22.67,
+     19.43,
+     24.03,
+     21.59,
+     28.94,
+     22.79,
+     33.68
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 24.62,
+    "median": 22.38,
+    "sd": 5.143030883308661,
+    "cv": 0.20889646154787414,
+    "mad": 1.6400000000000006,
+    "rcv": 0.10864450402144775,
+    "min": 18.98,
+    "max": 32.34,
+    "q1": 21.69,
+    "q3": 27.63,
+    "values": [
+     18.98,
+     22.37,
+     32.34,
+     31.24,
+     21.01,
+     24.02,
+     22.38
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 10.9%); small changes cannot be resolved.",
+    "The 95% interval for the change [-7 ms, +9 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": -0.41000000000000014,
+   "relPct": -1.7990346643264594,
+   "ci": {
+    "low": -6.57,
+    "high": 8.569999999999997,
+    "level": 0.95
+   },
+   "p": 0.7103729603729604,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "hash",
+   "base": {
+    "n": 7,
+    "mean": 3.7514285714285713,
+    "median": 3.57,
+    "sd": 0.6124929542840628,
+    "cv": 0.16326925666368772,
+    "mad": 0.3500000000000001,
+    "rcv": 0.14535294117647063,
+    "min": 3.13,
+    "max": 4.64,
+    "q1": 3.26,
+    "q3": 4.2,
+    "values": [
+     3.26,
+     3.13,
+     3.57,
+     3.92,
+     4.48,
+     3.26,
+     4.64
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 3.5785714285714287,
+    "median": 3.68,
+    "sd": 0.5954110224998238,
+    "cv": 0.16638232165663738,
+    "mad": 0.38000000000000034,
+    "rcv": 0.15309456521739143,
+    "min": 2.77,
+    "max": 4.31,
+    "q1": 3.11,
+    "q3": 4.035,
+    "values": [
+     2.77,
+     2.92,
+     4.31,
+     4.03,
+     3.3,
+     4.04,
+     3.68
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 15.3%); small changes cannot be resolved.",
+    "The 95% interval for the change [-1 ms, +1 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": 0.11000000000000032,
+   "relPct": 3.081232492997208,
+   "ci": {
+    "low": -1.1800000000000006,
+    "high": 0.7800000000000002,
+    "level": 0.95
+   },
+   "p": 0.7785547785547785,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  },
+  {
+   "key": "process-assets",
+   "base": {
+    "n": 7,
+    "mean": 247.14714285714288,
+    "median": 237,
+    "sd": 38.389420727715134,
+    "cv": 0.15533022265163374,
+    "mad": 17.409999999999997,
+    "rcv": 0.10891167088607592,
+    "min": 197.59,
+    "max": 319.16,
+    "q1": 228.26,
+    "q3": 259.88,
+    "values": [
+     228.59,
+     197.59,
+     227.93,
+     265.35,
+     254.41,
+     319.16,
+     237
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 225.81,
+    "median": 224.84,
+    "sd": 25.72365707541082,
+    "cv": 0.1139172626341208,
+    "mad": 23.669999999999987,
+    "rcv": 0.156080510585305,
+    "min": 197.82,
+    "max": 267.77,
+    "q1": 206.28,
+    "q3": 238.83999999999997,
+    "values": [
+     197.82,
+     267.77,
+     224.84,
+     214.52,
+     198.04,
+     229.17,
+     248.51
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 15.6%); small changes cannot be resolved.",
+    "The change is not statistically distinguishable from noise (p=0.383, 95% interval [-56 ms, +20 ms])."
+   ],
+   "delta": -12.159999999999997,
+   "relPct": -5.130801687763712,
+   "ci": {
+    "low": -56.370000000000005,
+    "high": 19.919999999999987,
+    "level": 0.95
+   },
+   "p": 0.38286713286713286,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "inconclusive"
+  },
+  {
+   "key": "emit",
+   "base": {
+    "n": 7,
+    "mean": 4.168571428571429,
+    "median": 4.08,
+    "sd": 0.42171983478088737,
+    "cv": 0.10116651279870498,
+    "mad": 0.25,
+    "rcv": 0.09084558823529411,
+    "min": 3.71,
+    "max": 4.89,
+    "q1": 3.915,
+    "q3": 4.335,
+    "values": [
+     3.71,
+     4.08,
+     3.83,
+     4,
+     4.08,
+     4.89,
+     4.59
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 4.1414285714285715,
+    "median": 3.96,
+    "sd": 0.9566334820858083,
+    "cv": 0.2309911822904677,
+    "mad": 0.3799999999999999,
+    "rcv": 0.1422696969696969,
+    "min": 3.41,
+    "max": 6.18,
+    "q1": 3.5300000000000002,
+    "q3": 4.1899999999999995,
+    "values": [
+     4.12,
+     3.58,
+     6.18,
+     4.26,
+     3.41,
+     3.96,
+     3.48
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 14.2%); small changes cannot be resolved.",
+    "The 95% interval for the change [-1 ms, +0 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": -0.1200000000000001,
+   "relPct": -2.9411764705882377,
+   "ci": {
+    "low": -1.0099999999999998,
+    "high": 0.29000000000000004,
+    "level": 0.95
+   },
+   "p": 0.5110722610722611,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  }
+ ],
+ "assetStages": [
+  {
+   "key": "optimize-size",
+   "base": {
+    "n": 7,
+    "mean": 242.50857142857143,
+    "median": 233.13,
+    "sd": 36.13454138289818,
+    "cv": 0.14900315139393439,
+    "mad": 17.72,
+    "rcv": 0.11269108222879937,
+    "min": 194.18,
+    "max": 308.51,
+    "q1": 224.76999999999998,
+    "q3": 256.1,
+    "values": [
+     225.29,
+     194.18,
+     224.25,
+     261.35,
+     250.85,
+     308.51,
+     233.13
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 221.4328571428571,
+    "median": 219.9,
+    "sd": 26.694065329385932,
+    "cv": 0.12055151016799776,
+    "mad": 25.22999999999999,
+    "rcv": 0.17010458390177344,
+    "min": 190.17,
+    "max": 264.36,
+    "q1": 202.325,
+    "q3": 235.475,
+    "values": [
+     190.17,
+     264.36,
+     219.9,
+     210.75,
+     193.9,
+     225.82,
+     245.13
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 17.0%); small changes cannot be resolved.",
+    "The change is not statistically distinguishable from noise (p=0.259, 95% interval [-57 ms, +20 ms])."
+   ],
+   "delta": -13.22999999999999,
+   "relPct": -5.674945309483975,
+   "ci": {
+    "low": -56.94999999999999,
+    "high": 19.840000000000003,
+    "level": 0.95
+   },
+   "p": 0.25932400932400934,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "inconclusive"
+  },
+  {
+   "key": "optimize-hash",
+   "base": {
+    "n": 7,
+    "mean": 4.085714285714286,
+    "median": 3.16,
+    "sd": 2.608389395411513,
+    "cv": 0.6384169848909297,
+    "mad": 0.2200000000000002,
+    "rcv": 0.10321898734177225,
+    "min": 2.8,
+    "max": 9.98,
+    "q1": 2.99,
+    "q3": 3.34,
+    "values": [
+     2.8,
+     2.94,
+     3.16,
+     3.5,
+     3.04,
+     9.98,
+     3.18
+    ]
+   },
+   "head": {
+    "n": 7,
+    "mean": 3.7971428571428576,
+    "median": 3.21,
+    "sd": 1.5266053221195746,
+    "cv": 0.4020405287749067,
+    "mad": 0.31999999999999984,
+    "rcv": 0.14779813084112142,
+    "min": 2.79,
+    "max": 7.08,
+    "q1": 2.92,
+    "q3": 3.83,
+    "values": [
+     7.08,
+     2.89,
+     4.22,
+     3.21,
+     3.44,
+     2.79,
+     2.95
+    ]
+   },
+   "notes": [
+    "High variability (robust CV 14.8%); small changes cannot be resolved.",
+    "The 95% interval for the change [-1 ms, +1 ms] lies within ±+25 ms, the configured materiality bound."
+   ],
+   "delta": 0.04999999999999982,
+   "relPct": 1.5822784810126524,
+   "ci": {
+    "low": -0.5499999999999998,
+    "high": 1.1799999999999997,
+    "level": 0.95
+   },
+   "p": 1,
+   "exactP": true,
+   "materialBoundMs": 25,
+   "verdict": "no-material-change"
+  }
+ ],
+ "modules": {
+  "base": [
+   {
+    "name": "./src/index.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 31.47,
+    "buildingMedian": 32,
+    "resolvingMedian": 46,
+    "attributedMedian": 31.47
+   },
+   {
+    "name": "./src/utils/date.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 6.9,
+    "buildingMedian": 7,
+    "resolvingMedian": 5,
+    "attributedMedian": 2.55
+   },
+   {
+    "name": "./src/widgets/widget59.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 5.32,
+    "buildingMedian": 5,
+    "resolvingMedian": 5,
+    "attributedMedian": 1.64
+   },
+   {
+    "name": "./src/components/header.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 5.87,
+    "buildingMedian": 6,
+    "resolvingMedian": 4,
+    "attributedMedian": 1.89
+   },
+   {
+    "name": "./src/components/footer.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 7.09,
+    "buildingMedian": 7,
+    "resolvingMedian": 5,
+    "attributedMedian": 2.78
+   },
+   {
+    "name": "./src/widgets/widget58.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 2.17,
+    "buildingMedian": 2,
+    "resolvingMedian": 2,
+    "attributedMedian": 2.17
+   },
+   {
+    "name": "./src/widgets/widget57.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.88,
+    "buildingMedian": 2,
+    "resolvingMedian": 2,
+    "attributedMedian": 1.88
+   },
+   {
+    "name": "./src/widgets/widget56.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 2.72,
+    "buildingMedian": 3,
+    "resolvingMedian": 1,
+    "attributedMedian": 2.72
+   },
+   {
+    "name": "./src/widgets/widget55.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 2.15,
+    "buildingMedian": 2,
+    "resolvingMedian": 2,
+    "attributedMedian": 2.15
+   },
+   {
+    "name": "./src/widgets/widget54.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.58,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.58
+   },
+   {
+    "name": "./src/widgets/widget53.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.33,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.33
+   },
+   {
+    "name": "./src/widgets/widget52.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.13,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.13
+   },
+   {
+    "name": "./src/widgets/widget51.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.36,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.36
+   },
+   {
+    "name": "./src/widgets/widget50.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.3,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.3
+   },
+   {
+    "name": "./src/widgets/widget49.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.18,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.18
+   },
+   {
+    "name": "./src/widgets/widget48.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.11,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.11
+   },
+   {
+    "name": "./src/widgets/widget47.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.28,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.28
+   },
+   {
+    "name": "./src/widgets/widget46.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.37,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.37
+   },
+   {
+    "name": "./src/widgets/widget45.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.28,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.28
+   },
+   {
+    "name": "./src/widgets/widget44.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.18,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.18
+   },
+   {
+    "name": "./src/widgets/widget43.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.35,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.35
+   },
+   {
+    "name": "./src/widgets/widget42.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.14,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.14
+   },
+   {
+    "name": "./src/widgets/widget41.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.35,
+    "buildingMedian": 2,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.35
+   },
+   {
+    "name": "./src/widgets/widget40.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.21,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.21
+   },
+   {
+    "name": "./src/widgets/widget39.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.26,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.26
+   },
+   {
+    "name": "./src/widgets/widget38.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.21,
+    "buildingMedian": 2,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.21
+   },
+   {
+    "name": "./src/widgets/widget37.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.13,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.13
+   },
+   {
+    "name": "./src/widgets/widget36.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.26,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.26
+   },
+   {
+    "name": "./src/widgets/widget35.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.16,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.16
+   },
+   {
+    "name": "./src/widgets/widget34.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.22,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.22
+   },
+   {
+    "name": "./src/widgets/widget33.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.07,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.07
+   },
+   {
+    "name": "./src/widgets/widget32.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.07,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.07
+   },
+   {
+    "name": "./src/widgets/widget31.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.06,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.06
+   },
+   {
+    "name": "./src/widgets/widget30.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.07,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.07
+   },
+   {
+    "name": "./src/widgets/widget29.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.08,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.08
+   },
+   {
+    "name": "./src/widgets/widget28.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.19,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.19
+   },
+   {
+    "name": "./src/widgets/widget27.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.14,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.14
+   },
+   {
+    "name": "./src/widgets/widget26.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.2,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.2
+   },
+   {
+    "name": "./src/widgets/widget25.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.2,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.2
+   },
+   {
+    "name": "./src/widgets/widget24.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.14,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.14
+   },
+   {
+    "name": "./src/widgets/widget23.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.2,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.2
+   },
+   {
+    "name": "./src/widgets/widget22.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.29,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.29
+   },
+   {
+    "name": "./src/widgets/widget21.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.22,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.22
+   },
+   {
+    "name": "./src/widgets/widget20.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.24,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.24
+   },
+   {
+    "name": "./src/widgets/widget19.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.13,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.13
+   },
+   {
+    "name": "./src/widgets/widget18.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.14,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.14
+   },
+   {
+    "name": "./src/widgets/widget17.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 3.43,
+    "buildingMedian": 3,
+    "resolvingMedian": 1,
+    "attributedMedian": 3.43
+   },
+   {
+    "name": "./src/widgets/widget16.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.05,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.05
+   },
+   {
+    "name": "./src/widgets/widget15.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.02,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.02
+   },
+   {
+    "name": "./src/widgets/widget14.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.99,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.99
+   },
+   {
+    "name": "./src/widgets/widget13.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.02,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.02
+   },
+   {
+    "name": "./src/widgets/widget12.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.01,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.01
+   },
+   {
+    "name": "./src/widgets/widget11.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.04,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.04
+   },
+   {
+    "name": "./src/widgets/widget10.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.07,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.07
+   },
+   {
+    "name": "./src/widgets/widget9.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.99,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.99
+   },
+   {
+    "name": "./src/widgets/widget8.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.96,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.96
+   },
+   {
+    "name": "./src/widgets/widget7.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.96,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.96
+   },
+   {
+    "name": "./src/widgets/widget6.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.05,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.05
+   },
+   {
+    "name": "./src/widgets/widget5.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.05,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.05
+   },
+   {
+    "name": "./src/widgets/widget4.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.9,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.9
+   },
+   {
+    "name": "./src/widgets/widget3.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.01,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.01
+   },
+   {
+    "name": "./src/widgets/widget2.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.96,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.96
+   },
+   {
+    "name": "./src/widgets/widget1.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.91,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.91
+   },
+   {
+    "name": "./src/widgets/widget0.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.92,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.92
+   }
+  ],
+  "head": [
+   {
+    "name": "./src/index.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 25.41,
+    "buildingMedian": 25,
+    "resolvingMedian": 38,
+    "attributedMedian": 25.41
+   },
+   {
+    "name": "./src/utils/date.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 2.48,
+    "buildingMedian": 3,
+    "resolvingMedian": 4,
+    "attributedMedian": 2.38
+   },
+   {
+    "name": "./src/widgets/widget59.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 3.06,
+    "buildingMedian": 3,
+    "resolvingMedian": 4,
+    "attributedMedian": 2.39
+   },
+   {
+    "name": "./src/components/header.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 2.88,
+    "buildingMedian": 3,
+    "resolvingMedian": 15,
+    "attributedMedian": 1.63
+   },
+   {
+    "name": "./src/components/footer.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 3.89,
+    "buildingMedian": 4,
+    "resolvingMedian": 15,
+    "attributedMedian": 2.51
+   },
+   {
+    "name": "./src/widgets/widget58.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 2.05,
+    "buildingMedian": 2,
+    "resolvingMedian": 2,
+    "attributedMedian": 1.31
+   },
+   {
+    "name": "./src/widgets/widget57.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.07,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.07
+   },
+   {
+    "name": "./src/widgets/widget56.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.32,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.32
+   },
+   {
+    "name": "./src/widgets/widget55.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.66,
+    "buildingMedian": 2,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.66
+   },
+   {
+    "name": "./src/widgets/widget54.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 1.09,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 1.09
+   },
+   {
+    "name": "./src/widgets/widget53.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.78,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.78
+   },
+   {
+    "name": "./src/widgets/widget52.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.72,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.72
+   },
+   {
+    "name": "./src/widgets/widget51.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.77,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.77
+   },
+   {
+    "name": "./src/widgets/widget50.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.62,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.62
+   },
+   {
+    "name": "./src/widgets/widget49.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.64,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.64
+   },
+   {
+    "name": "./src/widgets/widget48.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.67,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.67
+   },
+   {
+    "name": "./src/widgets/widget47.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.61,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.61
+   },
+   {
+    "name": "./src/widgets/widget46.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.64,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.64
+   },
+   {
+    "name": "./src/widgets/widget45.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.63,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.63
+   },
+   {
+    "name": "./src/widgets/widget44.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.63,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.63
+   },
+   {
+    "name": "./src/widgets/widget43.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.61,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.61
+   },
+   {
+    "name": "./src/widgets/widget42.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.57,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.57
+   },
+   {
+    "name": "./src/widgets/widget41.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.67,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.67
+   },
+   {
+    "name": "./src/widgets/widget40.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.58,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.58
+   },
+   {
+    "name": "./src/widgets/widget39.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.62,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.62
+   },
+   {
+    "name": "./src/widgets/widget38.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.65,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.65
+   },
+   {
+    "name": "./src/widgets/widget37.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.58,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.58
+   },
+   {
+    "name": "./src/widgets/widget36.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.58,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.58
+   },
+   {
+    "name": "./src/widgets/widget35.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.58,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.58
+   },
+   {
+    "name": "./src/widgets/widget34.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.58,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.58
+   },
+   {
+    "name": "./src/widgets/widget33.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.59,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.59
+   },
+   {
+    "name": "./src/widgets/widget32.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget31.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.61,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.61
+   },
+   {
+    "name": "./src/widgets/widget30.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.55,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.55
+   },
+   {
+    "name": "./src/widgets/widget29.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.57,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.57
+   },
+   {
+    "name": "./src/widgets/widget28.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget27.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.7,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.7
+   },
+   {
+    "name": "./src/widgets/widget26.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.66,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.66
+   },
+   {
+    "name": "./src/widgets/widget25.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget24.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.62,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.62
+   },
+   {
+    "name": "./src/widgets/widget23.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.61,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.61
+   },
+   {
+    "name": "./src/widgets/widget22.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.66,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.66
+   },
+   {
+    "name": "./src/widgets/widget21.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.64,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.64
+   },
+   {
+    "name": "./src/widgets/widget20.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.57,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.57
+   },
+   {
+    "name": "./src/widgets/widget19.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.61,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.61
+   },
+   {
+    "name": "./src/widgets/widget18.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.58,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.58
+   },
+   {
+    "name": "./src/widgets/widget17.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.82,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.82
+   },
+   {
+    "name": "./src/widgets/widget16.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.7,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.7
+   },
+   {
+    "name": "./src/widgets/widget15.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.63,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.63
+   },
+   {
+    "name": "./src/widgets/widget14.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget13.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget12.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.54,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.54
+   },
+   {
+    "name": "./src/widgets/widget11.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget10.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget9.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.63,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.63
+   },
+   {
+    "name": "./src/widgets/widget8.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.57,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.57
+   },
+   {
+    "name": "./src/widgets/widget7.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.6,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.6
+   },
+   {
+    "name": "./src/widgets/widget6.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.55,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.55
+   },
+   {
+    "name": "./src/widgets/widget5.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.68,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.68
+   },
+   {
+    "name": "./src/widgets/widget4.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.54,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.54
+   },
+   {
+    "name": "./src/widgets/widget3.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.81,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.81
+   },
+   {
+    "name": "./src/widgets/widget2.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.65,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.65
+   },
+   {
+    "name": "./src/widgets/widget1.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.56,
+    "buildingMedian": 1,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.56
+   },
+   {
+    "name": "./src/widgets/widget0.js",
+    "builtRuns": 7,
+    "cachedRuns": 0,
+    "n": 7,
+    "totalMedian": 0.52,
+    "buildingMedian": 0,
+    "resolvingMedian": 1,
+    "attributedMedian": 0.52
+   }
+  ],
+  "changed": []
+ },
+ "graph": {
+  "added": 0,
+  "removed": 0,
+  "addedEdges": 0,
+  "removedEdges": 0,
+  "groups": [],
+  "removedNames": []
+ },
+ "cache": {
+  "base": {
+   "cacheType": "filesystem",
+   "available": true,
+   "lookups": 197,
+   "hits": 0,
+   "persistentHits": 0,
+   "misses": 197,
+   "hitRate": 0,
+   "modulesBuilt": {
+    "n": 7,
+    "mean": 64,
+    "median": 64,
+    "sd": 0,
+    "cv": 0,
+    "mad": 0,
+    "rcv": 0,
+    "min": 64,
+    "max": 64,
+    "q1": 64,
+    "q3": 64,
+    "values": [
+     64,
+     64,
+     64,
+     64,
+     64,
+     64,
+     64
+    ]
+   },
+   "modulesNotRebuilt": {
+    "n": 7,
+    "mean": 0,
+    "median": 0,
+    "sd": 0,
+    "cv": 0,
+    "mad": 0,
+    "rcv": 0,
+    "min": 0,
+    "max": 0,
+    "q1": 0,
+    "q3": 0,
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "categories": [
+    {
+     "name": "ResolverCachePlugin",
+     "lookups": 65,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 65,
+     "lookupMs": 2.824683000000846,
+     "hitRate": 0
+    },
+    {
+     "name": "Compilation/modules",
+     "lookups": 64,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 64,
+     "lookupMs": 2.350717000000259,
+     "hitRate": 0
+    },
+    {
+     "name": "FlagDependencyExportsPlugin",
+     "lookups": 64,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 64,
+     "lookupMs": 26.78218899999979,
+     "hitRate": 0
+    },
+    {
+     "name": "Compilation/codeGeneration",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 0.08487700000000586,
+     "hitRate": 0
+    },
+    {
+     "name": "Compilation/assets",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 0.03481699999997545,
+     "hitRate": 0
+    },
+    {
+     "name": "TerserWebpackPlugin",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 1.2057869999999866,
+     "hitRate": 0
+    },
+    {
+     "name": "RealContentHashPlugin",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 0.14823699999999462,
+     "hitRate": 0
+    }
+   ]
+  },
+  "head": {
+   "cacheType": "filesystem",
+   "available": true,
+   "lookups": 197,
+   "hits": 0,
+   "persistentHits": 0,
+   "misses": 197,
+   "hitRate": 0,
+   "modulesBuilt": {
+    "n": 7,
+    "mean": 64,
+    "median": 64,
+    "sd": 0,
+    "cv": 0,
+    "mad": 0,
+    "rcv": 0,
+    "min": 64,
+    "max": 64,
+    "q1": 64,
+    "q3": 64,
+    "values": [
+     64,
+     64,
+     64,
+     64,
+     64,
+     64,
+     64
+    ]
+   },
+   "modulesNotRebuilt": {
+    "n": 7,
+    "mean": 0,
+    "median": 0,
+    "sd": 0,
+    "cv": 0,
+    "mad": 0,
+    "rcv": 0,
+    "min": 0,
+    "max": 0,
+    "q1": 0,
+    "q3": 0,
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "categories": [
+    {
+     "name": "ResolverCachePlugin",
+     "lookups": 65,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 65,
+     "lookupMs": 3.0232249999997407,
+     "hitRate": 0
+    },
+    {
+     "name": "Compilation/modules",
+     "lookups": 64,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 64,
+     "lookupMs": 4.411060999999904,
+     "hitRate": 0
+    },
+    {
+     "name": "FlagDependencyExportsPlugin",
+     "lookups": 64,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 64,
+     "lookupMs": 22.66391899999951,
+     "hitRate": 0
+    },
+    {
+     "name": "Compilation/codeGeneration",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 0.06042999999999665,
+     "hitRate": 0
+    },
+    {
+     "name": "Compilation/assets",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 0.03704400000003716,
+     "hitRate": 0
+    },
+    {
+     "name": "TerserWebpackPlugin",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 1.1934569999999667,
+     "hitRate": 0
+    },
+    {
+     "name": "RealContentHashPlugin",
+     "lookups": 1,
+     "memoryHits": 0,
+     "persistentHits": 0,
+     "misses": 1,
+     "lookupMs": 0.23394499999994878,
+     "hitRate": 0
+    }
+   ]
+  }
+ },
+ "configDiff": [
+  {
+   "key": "rules",
+   "base": [
+    {
+     "test": "/\\.js$/",
+     "loaders": [
+      "loaders/i18n-extract.js"
+     ]
+    }
+   ],
+   "head": [
+    {
+     "test": "/\\.js$/",
+     "include": "./src/components",
+     "loaders": [
+      "loaders/i18n-extract.js"
+     ]
+    }
+   ]
+  }
+ ],
+ "changedFiles": [
+  {
+   "status": "M",
+   "path": "webpack.config.js"
+  }
+ ],
+ "pluginTimings": {
+  "base": null,
+  "head": null
+ },
+ "timelines": {
+  "base": {
+   "index": 1,
+   "wallMs": 1081.52,
+   "inProcess": {
+    "startupMs": 2.63,
+    "configMs": 0.45,
+    "compilerCreateMs": 333.85,
+    "buildMs": 568.35,
+    "cacheFlushMs": 110.28,
+    "totalMs": 1015.56
+   },
+   "spans": [
+    {
+     "name": "make",
+     "start": 380.86,
+     "end": 639.9
+    },
+    {
+     "name": "finish-modules",
+     "start": 642.45,
+     "end": 648.21
+    },
+    {
+     "name": "optimize-dependencies",
+     "start": 648.45,
+     "end": 653.12
+    },
+    {
+     "name": "optimize",
+     "start": 656.92,
+     "end": 665.85
+    },
+    {
+     "name": "ids",
+     "start": 666.02,
+     "end": 667.07
+    },
+    {
+     "name": "code-generation",
+     "start": 672.83,
+     "end": 692.26
+    },
+    {
+     "name": "hash",
+     "start": 693.81,
+     "end": 696.93
+    },
+    {
+     "name": "process-assets",
+     "start": 701.19,
+     "end": 898.78
+    },
+    {
+     "name": "seal",
+     "start": 648.21,
+     "end": 899.6
+    },
+    {
+     "name": "compile",
+     "start": 342.35,
+     "end": 899.96
+    },
+    {
+     "name": "emit",
+     "start": 900.58,
+     "end": 904.67
+    }
+   ],
+   "modules": [
+    {
+     "name": "./src/index.js",
+     "start": 440.47,
+     "end": 477.97
+    },
+    {
+     "name": "./src/utils/date.js",
+     "start": 483.66,
+     "end": 492.56
+    },
+    {
+     "name": "./src/widgets/widget59.js",
+     "start": 483.3,
+     "end": 487.33
+    },
+    {
+     "name": "./src/components/header.js",
+     "start": 483.56,
+     "end": 489.43
+    },
+    {
+     "name": "./src/components/footer.js",
+     "start": 483.62,
+     "end": 490.71
+    },
+    {
+     "name": "./src/widgets/widget58.js",
+     "start": 494.31,
+     "end": 496.2
+    },
+    {
+     "name": "./src/widgets/widget57.js",
+     "start": 497.79,
+     "end": 499.62
+    },
+    {
+     "name": "./src/widgets/widget56.js",
+     "start": 501.14,
+     "end": 503.42
+    },
+    {
+     "name": "./src/widgets/widget55.js",
+     "start": 505.35,
+     "end": 507.31
+    },
+    {
+     "name": "./src/widgets/widget54.js",
+     "start": 508.98,
+     "end": 510.4
+    },
+    {
+     "name": "./src/widgets/widget53.js",
+     "start": 511.56,
+     "end": 512.86
+    },
+    {
+     "name": "./src/widgets/widget52.js",
+     "start": 514.15,
+     "end": 515.25
+    },
+    {
+     "name": "./src/widgets/widget51.js",
+     "start": 516.38,
+     "end": 517.73
+    },
+    {
+     "name": "./src/widgets/widget50.js",
+     "start": 522.61,
+     "end": 523.81
+    },
+    {
+     "name": "./src/widgets/widget49.js",
+     "start": 525.14,
+     "end": 526.2
+    },
+    {
+     "name": "./src/widgets/widget48.js",
+     "start": 527.45,
+     "end": 528.66
+    },
+    {
+     "name": "./src/widgets/widget47.js",
+     "start": 529.92,
+     "end": 531.06
+    },
+    {
+     "name": "./src/widgets/widget46.js",
+     "start": 533.89,
+     "end": 535.03
+    },
+    {
+     "name": "./src/widgets/widget45.js",
+     "start": 536.06,
+     "end": 537.37
+    },
+    {
+     "name": "./src/widgets/widget44.js",
+     "start": 538.57,
+     "end": 539.66
+    },
+    {
+     "name": "./src/widgets/widget43.js",
+     "start": 540.73,
+     "end": 541.88
+    },
+    {
+     "name": "./src/widgets/widget42.js",
+     "start": 543.14,
+     "end": 544.25
+    },
+    {
+     "name": "./src/widgets/widget41.js",
+     "start": 545.26,
+     "end": 546.45
+    },
+    {
+     "name": "./src/widgets/widget40.js",
+     "start": 547.83,
+     "end": 548.95
+    },
+    {
+     "name": "./src/widgets/widget39.js",
+     "start": 549.96,
+     "end": 550.99
+    },
+    {
+     "name": "./src/widgets/widget38.js",
+     "start": 552.16,
+     "end": 553.28
+    },
+    {
+     "name": "./src/widgets/widget37.js",
+     "start": 554.28,
+     "end": 555.24
+    },
+    {
+     "name": "./src/widgets/widget36.js",
+     "start": 556.13,
+     "end": 557.19
+    },
+    {
+     "name": "./src/widgets/widget35.js",
+     "start": 558.17,
+     "end": 559.27
+    },
+    {
+     "name": "./src/widgets/widget34.js",
+     "start": 560.25,
+     "end": 561.28
+    },
+    {
+     "name": "./src/widgets/widget33.js",
+     "start": 562.14,
+     "end": 563.16
+    },
+    {
+     "name": "./src/widgets/widget32.js",
+     "start": 564.22,
+     "end": 565.25
+    },
+    {
+     "name": "./src/widgets/widget31.js",
+     "start": 566.22,
+     "end": 567.19
+    },
+    {
+     "name": "./src/widgets/widget30.js",
+     "start": 568.22,
+     "end": 569.26
+    },
+    {
+     "name": "./src/widgets/widget29.js",
+     "start": 570.19,
+     "end": 571.21
+    },
+    {
+     "name": "./src/widgets/widget28.js",
+     "start": 572.15,
+     "end": 573.2
+    },
+    {
+     "name": "./src/widgets/widget27.js",
+     "start": 574.29,
+     "end": 575.28
+    },
+    {
+     "name": "./src/widgets/widget26.js",
+     "start": 576.66,
+     "end": 577.78
+    },
+    {
+     "name": "./src/widgets/widget25.js",
+     "start": 579.36,
+     "end": 580.47
+    },
+    {
+     "name": "./src/widgets/widget24.js",
+     "start": 581.69,
+     "end": 582.74
+    },
+    {
+     "name": "./src/widgets/widget23.js",
+     "start": 583.89,
+     "end": 584.98
+    },
+    {
+     "name": "./src/widgets/widget22.js",
+     "start": 586.05,
+     "end": 587.35
+    },
+    {
+     "name": "./src/widgets/widget21.js",
+     "start": 588.46,
+     "end": 589.63
+    },
+    {
+     "name": "./src/widgets/widget20.js",
+     "start": 590.62,
+     "end": 591.74
+    },
+    {
+     "name": "./src/widgets/widget19.js",
+     "start": 592.66,
+     "end": 593.78
+    },
+    {
+     "name": "./src/widgets/widget18.js",
+     "start": 594.65,
+     "end": 595.74
+    },
+    {
+     "name": "./src/widgets/widget17.js",
+     "start": 601.2,
+     "end": 604.1
+    },
+    {
+     "name": "./src/widgets/widget16.js",
+     "start": 605.22,
+     "end": 606.16
+    },
+    {
+     "name": "./src/widgets/widget15.js",
+     "start": 607.23,
+     "end": 608.08
+    },
+    {
+     "name": "./src/widgets/widget14.js",
+     "start": 609.02,
+     "end": 610.02
+    },
+    {
+     "name": "./src/widgets/widget13.js",
+     "start": 612.31,
+     "end": 613.25
+    },
+    {
+     "name": "./src/widgets/widget12.js",
+     "start": 614.23,
+     "end": 615.11
+    },
+    {
+     "name": "./src/widgets/widget11.js",
+     "start": 616.2,
+     "end": 617.13
+    },
+    {
+     "name": "./src/widgets/widget10.js",
+     "start": 618.08,
+     "end": 619.01
+    },
+    {
+     "name": "./src/widgets/widget9.js",
+     "start": 620.2,
+     "end": 621.12
+    },
+    {
+     "name": "./src/widgets/widget8.js",
+     "start": 622.01,
+     "end": 622.92
+    },
+    {
+     "name": "./src/widgets/widget7.js",
+     "start": 623.87,
+     "end": 624.74
+    },
+    {
+     "name": "./src/widgets/widget6.js",
+     "start": 625.63,
+     "end": 626.46
+    },
+    {
+     "name": "./src/widgets/widget5.js",
+     "start": 627.46,
+     "end": 628.35
+    },
+    {
+     "name": "./src/widgets/widget4.js",
+     "start": 629.46,
+     "end": 630.35
+    },
+    {
+     "name": "./src/widgets/widget3.js",
+     "start": 631.3,
+     "end": 632.18
+    },
+    {
+     "name": "./src/widgets/widget2.js",
+     "start": 633.76,
+     "end": 634.7
+    },
+    {
+     "name": "./src/widgets/widget1.js",
+     "start": 635.88,
+     "end": 636.74
+    },
+    {
+     "name": "./src/widgets/widget0.js",
+     "start": 637.87,
+     "end": 638.76
+    }
+   ]
+  },
+  "head": {
+   "index": 6,
+   "wallMs": 1004.79,
+   "inProcess": {
+    "startupMs": 3.35,
+    "configMs": 1.78,
+    "compilerCreateMs": 279.5,
+    "buildMs": 552.84,
+    "cacheFlushMs": 104.93,
+    "totalMs": 942.4
+   },
+   "spans": [
+    {
+     "name": "make",
+     "start": 307.77,
+     "end": 516.29
+    },
+    {
+     "name": "finish-modules",
+     "start": 518.82,
+     "end": 525.24
+    },
+    {
+     "name": "optimize-dependencies",
+     "start": 525.56,
+     "end": 530.53
+    },
+    {
+     "name": "optimize",
+     "start": 534.2,
+     "end": 543.21
+    },
+    {
+     "name": "ids",
+     "start": 543.38,
+     "end": 544.63
+    },
+    {
+     "name": "code-generation",
+     "start": 550.91,
+     "end": 573.28
+    },
+    {
+     "name": "hash",
+     "start": 574.94,
+     "end": 578.62
+    },
+    {
+     "name": "process-assets",
+     "start": 583.42,
+     "end": 831.93
+    },
+    {
+     "name": "seal",
+     "start": 525.24,
+     "end": 832.7
+    },
+    {
+     "name": "compile",
+     "start": 287.99,
+     "end": 832.97
+    },
+    {
+     "name": "emit",
+     "start": 833.45,
+     "end": 836.93
+    }
+   ],
+   "modules": [
+    {
+     "name": "./src/index.js",
+     "start": 347.77,
+     "end": 372.3
+    },
+    {
+     "name": "./src/utils/date.js",
+     "start": 377.64,
+     "end": 380.52
+    },
+    {
+     "name": "./src/widgets/widget59.js",
+     "start": 380.79,
+     "end": 383
+    },
+    {
+     "name": "./src/components/header.js",
+     "start": 388.66,
+     "end": 391.35
+    },
+    {
+     "name": "./src/components/footer.js",
+     "start": 389.24,
+     "end": 392.81
+    },
+    {
+     "name": "./src/widgets/widget58.js",
+     "start": 386.29,
+     "end": 387.6
+    },
+    {
+     "name": "./src/widgets/widget57.js",
+     "start": 393.89,
+     "end": 395.26
+    },
+    {
+     "name": "./src/widgets/widget56.js",
+     "start": 396.85,
+     "end": 398.18
+    },
+    {
+     "name": "./src/widgets/widget55.js",
+     "start": 400.17,
+     "end": 401.96
+    },
+    {
+     "name": "./src/widgets/widget54.js",
+     "start": 403.73,
+     "end": 404.9
+    },
+    {
+     "name": "./src/widgets/widget53.js",
+     "start": 406.42,
+     "end": 407.29
+    },
+    {
+     "name": "./src/widgets/widget52.js",
+     "start": 408.4,
+     "end": 409.14
+    },
+    {
+     "name": "./src/widgets/widget51.js",
+     "start": 410.23,
+     "end": 410.94
+    },
+    {
+     "name": "./src/widgets/widget50.js",
+     "start": 412.19,
+     "end": 412.99
+    },
+    {
+     "name": "./src/widgets/widget49.js",
+     "start": 414.75,
+     "end": 415.42
+    },
+    {
+     "name": "./src/widgets/widget48.js",
+     "start": 416.76,
+     "end": 417.45
+    },
+    {
+     "name": "./src/widgets/widget47.js",
+     "start": 418.62,
+     "end": 419.48
+    },
+    {
+     "name": "./src/widgets/widget46.js",
+     "start": 421.29,
+     "end": 421.95
+    },
+    {
+     "name": "./src/widgets/widget45.js",
+     "start": 422.98,
+     "end": 423.61
+    },
+    {
+     "name": "./src/widgets/widget44.js",
+     "start": 424.79,
+     "end": 425.52
+    },
+    {
+     "name": "./src/widgets/widget43.js",
+     "start": 426.59,
+     "end": 427.19
+    },
+    {
+     "name": "./src/widgets/widget42.js",
+     "start": 428.12,
+     "end": 428.74
+    },
+    {
+     "name": "./src/widgets/widget41.js",
+     "start": 429.7,
+     "end": 430.37
+    },
+    {
+     "name": "./src/widgets/widget40.js",
+     "start": 431.33,
+     "end": 431.87
+    },
+    {
+     "name": "./src/widgets/widget39.js",
+     "start": 432.74,
+     "end": 433.34
+    },
+    {
+     "name": "./src/widgets/widget38.js",
+     "start": 434.28,
+     "end": 434.94
+    },
+    {
+     "name": "./src/widgets/widget37.js",
+     "start": 436,
+     "end": 436.73
+    },
+    {
+     "name": "./src/widgets/widget36.js",
+     "start": 438.01,
+     "end": 438.69
+    },
+    {
+     "name": "./src/widgets/widget35.js",
+     "start": 439.92,
+     "end": 440.6
+    },
+    {
+     "name": "./src/widgets/widget34.js",
+     "start": 441.68,
+     "end": 442.26
+    },
+    {
+     "name": "./src/widgets/widget33.js",
+     "start": 443.38,
+     "end": 443.96
+    },
+    {
+     "name": "./src/widgets/widget32.js",
+     "start": 444.93,
+     "end": 445.48
+    },
+    {
+     "name": "./src/widgets/widget31.js",
+     "start": 446.37,
+     "end": 446.9
+    },
+    {
+     "name": "./src/widgets/widget30.js",
+     "start": 447.78,
+     "end": 448.38
+    },
+    {
+     "name": "./src/widgets/widget29.js",
+     "start": 449.24,
+     "end": 449.76
+    },
+    {
+     "name": "./src/widgets/widget28.js",
+     "start": 450.74,
+     "end": 451.28
+    },
+    {
+     "name": "./src/widgets/widget27.js",
+     "start": 454.66,
+     "end": 455.36
+    },
+    {
+     "name": "./src/widgets/widget26.js",
+     "start": 456.52,
+     "end": 457.23
+    },
+    {
+     "name": "./src/widgets/widget25.js",
+     "start": 458.29,
+     "end": 458.79
+    },
+    {
+     "name": "./src/widgets/widget24.js",
+     "start": 459.73,
+     "end": 460.29
+    },
+    {
+     "name": "./src/widgets/widget23.js",
+     "start": 461.26,
+     "end": 461.78
+    },
+    {
+     "name": "./src/widgets/widget22.js",
+     "start": 463.32,
+     "end": 464.41
+    },
+    {
+     "name": "./src/widgets/widget21.js",
+     "start": 465.52,
+     "end": 466.03
+    },
+    {
+     "name": "./src/widgets/widget20.js",
+     "start": 467.22,
+     "end": 467.74
+    },
+    {
+     "name": "./src/widgets/widget19.js",
+     "start": 468.73,
+     "end": 469.29
+    },
+    {
+     "name": "./src/widgets/widget18.js",
+     "start": 470.18,
+     "end": 470.68
+    },
+    {
+     "name": "./src/widgets/widget17.js",
+     "start": 471.66,
+     "end": 472.68
+    },
+    {
+     "name": "./src/widgets/widget16.js",
+     "start": 474.98,
+     "end": 476.58
+    },
+    {
+     "name": "./src/widgets/widget15.js",
+     "start": 478.73,
+     "end": 480.25
+    },
+    {
+     "name": "./src/widgets/widget14.js",
+     "start": 482.93,
+     "end": 483.53
+    },
+    {
+     "name": "./src/widgets/widget13.js",
+     "start": 486.59,
+     "end": 487.2
+    },
+    {
+     "name": "./src/widgets/widget12.js",
+     "start": 491.05,
+     "end": 491.69
+    },
+    {
+     "name": "./src/widgets/widget11.js",
+     "start": 493.66,
+     "end": 494.41
+    },
+    {
+     "name": "./src/widgets/widget10.js",
+     "start": 495.46,
+     "end": 496.11
+    },
+    {
+     "name": "./src/widgets/widget9.js",
+     "start": 497.62,
+     "end": 498.25
+    },
+    {
+     "name": "./src/widgets/widget8.js",
+     "start": 499.57,
+     "end": 500.21
+    },
+    {
+     "name": "./src/widgets/widget7.js",
+     "start": 501.29,
+     "end": 501.89
+    },
+    {
+     "name": "./src/widgets/widget6.js",
+     "start": 503.17,
+     "end": 503.7
+    },
+    {
+     "name": "./src/widgets/widget5.js",
+     "start": 504.96,
+     "end": 505.67
+    },
+    {
+     "name": "./src/widgets/widget4.js",
+     "start": 506.91,
+     "end": 507.49
+    },
+    {
+     "name": "./src/widgets/widget3.js",
+     "start": 508.62,
+     "end": 509.43
+    },
+    {
+     "name": "./src/widgets/widget2.js",
+     "start": 510.61,
+     "end": 511.44
+    },
+    {
+     "name": "./src/widgets/widget1.js",
+     "start": 512.98,
+     "end": 513.67
+    },
+    {
+     "name": "./src/widgets/widget0.js",
+     "start": 514.68,
+     "end": 515.18
+    }
+   ]
+  }
+ },
+ "graphs": {
+  "base": {
+   "entries": [],
+   "nodes": [
+    {
+     "name": "./src/index.js",
+     "size": 507,
+     "depth": 0,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/index.js"
+    },
+    {
+     "name": "./src/utils/date.js",
+     "size": 284,
+     "depth": 1,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/utils/date.js"
+    },
+    {
+     "name": "./src/widgets/widget59.js",
+     "size": 323,
+     "depth": 1,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget59.js"
+    },
+    {
+     "name": "./src/components/header.js",
+     "size": 150,
+     "depth": 1,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/components/header.js"
+    },
+    {
+     "name": "./src/components/footer.js",
+     "size": 98,
+     "depth": 1,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/components/footer.js"
+    },
+    {
+     "name": "./src/widgets/widget58.js",
+     "size": 323,
+     "depth": 2,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget58.js"
+    },
+    {
+     "name": "./src/widgets/widget57.js",
+     "size": 323,
+     "depth": 3,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget57.js"
+    },
+    {
+     "name": "./src/widgets/widget56.js",
+     "size": 323,
+     "depth": 4,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget56.js"
+    },
+    {
+     "name": "./src/widgets/widget55.js",
+     "size": 323,
+     "depth": 5,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget55.js"
+    },
+    {
+     "name": "./src/widgets/widget54.js",
+     "size": 323,
+     "depth": 6,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget54.js"
+    },
+    {
+     "name": "./src/widgets/widget53.js",
+     "size": 323,
+     "depth": 7,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget53.js"
+    },
+    {
+     "name": "./src/widgets/widget52.js",
+     "size": 323,
+     "depth": 8,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget52.js"
+    },
+    {
+     "name": "./src/widgets/widget51.js",
+     "size": 323,
+     "depth": 9,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget51.js"
+    },
+    {
+     "name": "./src/widgets/widget50.js",
+     "size": 323,
+     "depth": 10,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget50.js"
+    },
+    {
+     "name": "./src/widgets/widget49.js",
+     "size": 323,
+     "depth": 11,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget49.js"
+    },
+    {
+     "name": "./src/widgets/widget48.js",
+     "size": 323,
+     "depth": 12,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget48.js"
+    },
+    {
+     "name": "./src/widgets/widget47.js",
+     "size": 323,
+     "depth": 13,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget47.js"
+    },
+    {
+     "name": "./src/widgets/widget46.js",
+     "size": 323,
+     "depth": 14,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget46.js"
+    },
+    {
+     "name": "./src/widgets/widget45.js",
+     "size": 323,
+     "depth": 15,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget45.js"
+    },
+    {
+     "name": "./src/widgets/widget44.js",
+     "size": 323,
+     "depth": 16,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget44.js"
+    },
+    {
+     "name": "./src/widgets/widget43.js",
+     "size": 323,
+     "depth": 17,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget43.js"
+    },
+    {
+     "name": "./src/widgets/widget42.js",
+     "size": 323,
+     "depth": 18,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget42.js"
+    },
+    {
+     "name": "./src/widgets/widget41.js",
+     "size": 323,
+     "depth": 19,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget41.js"
+    },
+    {
+     "name": "./src/widgets/widget40.js",
+     "size": 323,
+     "depth": 20,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget40.js"
+    },
+    {
+     "name": "./src/widgets/widget39.js",
+     "size": 323,
+     "depth": 21,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget39.js"
+    },
+    {
+     "name": "./src/widgets/widget38.js",
+     "size": 323,
+     "depth": 22,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget38.js"
+    },
+    {
+     "name": "./src/widgets/widget37.js",
+     "size": 323,
+     "depth": 23,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget37.js"
+    },
+    {
+     "name": "./src/widgets/widget36.js",
+     "size": 323,
+     "depth": 24,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget36.js"
+    },
+    {
+     "name": "./src/widgets/widget35.js",
+     "size": 323,
+     "depth": 25,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget35.js"
+    },
+    {
+     "name": "./src/widgets/widget34.js",
+     "size": 323,
+     "depth": 26,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget34.js"
+    },
+    {
+     "name": "./src/widgets/widget33.js",
+     "size": 323,
+     "depth": 27,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget33.js"
+    },
+    {
+     "name": "./src/widgets/widget32.js",
+     "size": 323,
+     "depth": 28,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget32.js"
+    },
+    {
+     "name": "./src/widgets/widget31.js",
+     "size": 323,
+     "depth": 29,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget31.js"
+    },
+    {
+     "name": "./src/widgets/widget30.js",
+     "size": 323,
+     "depth": 30,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget30.js"
+    },
+    {
+     "name": "./src/widgets/widget29.js",
+     "size": 323,
+     "depth": 31,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget29.js"
+    },
+    {
+     "name": "./src/widgets/widget28.js",
+     "size": 323,
+     "depth": 32,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget28.js"
+    },
+    {
+     "name": "./src/widgets/widget27.js",
+     "size": 323,
+     "depth": 33,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget27.js"
+    },
+    {
+     "name": "./src/widgets/widget26.js",
+     "size": 323,
+     "depth": 34,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget26.js"
+    },
+    {
+     "name": "./src/widgets/widget25.js",
+     "size": 323,
+     "depth": 35,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget25.js"
+    },
+    {
+     "name": "./src/widgets/widget24.js",
+     "size": 323,
+     "depth": 36,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget24.js"
+    },
+    {
+     "name": "./src/widgets/widget23.js",
+     "size": 323,
+     "depth": 37,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget23.js"
+    },
+    {
+     "name": "./src/widgets/widget22.js",
+     "size": 323,
+     "depth": 38,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget22.js"
+    },
+    {
+     "name": "./src/widgets/widget21.js",
+     "size": 323,
+     "depth": 39,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget21.js"
+    },
+    {
+     "name": "./src/widgets/widget20.js",
+     "size": 323,
+     "depth": 40,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget20.js"
+    },
+    {
+     "name": "./src/widgets/widget19.js",
+     "size": 323,
+     "depth": 41,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget19.js"
+    },
+    {
+     "name": "./src/widgets/widget18.js",
+     "size": 323,
+     "depth": 42,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget18.js"
+    },
+    {
+     "name": "./src/widgets/widget17.js",
+     "size": 323,
+     "depth": 43,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget17.js"
+    },
+    {
+     "name": "./src/widgets/widget16.js",
+     "size": 323,
+     "depth": 44,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget16.js"
+    },
+    {
+     "name": "./src/widgets/widget15.js",
+     "size": 323,
+     "depth": 45,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget15.js"
+    },
+    {
+     "name": "./src/widgets/widget14.js",
+     "size": 323,
+     "depth": 46,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget14.js"
+    },
+    {
+     "name": "./src/widgets/widget13.js",
+     "size": 323,
+     "depth": 47,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget13.js"
+    },
+    {
+     "name": "./src/widgets/widget12.js",
+     "size": 323,
+     "depth": 48,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget12.js"
+    },
+    {
+     "name": "./src/widgets/widget11.js",
+     "size": 323,
+     "depth": 49,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget11.js"
+    },
+    {
+     "name": "./src/widgets/widget10.js",
+     "size": 320,
+     "depth": 50,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget10.js"
+    },
+    {
+     "name": "./src/widgets/widget9.js",
+     "size": 316,
+     "depth": 51,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget9.js"
+    },
+    {
+     "name": "./src/widgets/widget8.js",
+     "size": 316,
+     "depth": 52,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget8.js"
+    },
+    {
+     "name": "./src/widgets/widget7.js",
+     "size": 316,
+     "depth": 53,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget7.js"
+    },
+    {
+     "name": "./src/widgets/widget6.js",
+     "size": 316,
+     "depth": 54,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget6.js"
+    },
+    {
+     "name": "./src/widgets/widget5.js",
+     "size": 316,
+     "depth": 55,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget5.js"
+    },
+    {
+     "name": "./src/widgets/widget4.js",
+     "size": 316,
+     "depth": 56,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget4.js"
+    },
+    {
+     "name": "./src/widgets/widget3.js",
+     "size": 316,
+     "depth": 57,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget3.js"
+    },
+    {
+     "name": "./src/widgets/widget2.js",
+     "size": 316,
+     "depth": 58,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget2.js"
+    },
+    {
+     "name": "./src/widgets/widget1.js",
+     "size": 316,
+     "depth": 59,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget1.js"
+    },
+    {
+     "name": "./src/widgets/widget0.js",
+     "size": 254,
+     "depth": 60,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/widgets/widget0.js"
+    }
+   ],
+   "edges": [
+    [
+     "./src/index.js",
+     "./src/utils/date.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/index.js",
+     "./src/widgets/widget59.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/index.js",
+     "./src/components/header.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/index.js",
+     "./src/components/footer.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget59.js",
+     "./src/widgets/widget58.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget58.js",
+     "./src/widgets/widget57.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget57.js",
+     "./src/widgets/widget56.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget56.js",
+     "./src/widgets/widget55.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget55.js",
+     "./src/widgets/widget54.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget54.js",
+     "./src/widgets/widget53.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget53.js",
+     "./src/widgets/widget52.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget52.js",
+     "./src/widgets/widget51.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget51.js",
+     "./src/widgets/widget50.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget50.js",
+     "./src/widgets/widget49.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget49.js",
+     "./src/widgets/widget48.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget48.js",
+     "./src/widgets/widget47.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget47.js",
+     "./src/widgets/widget46.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget46.js",
+     "./src/widgets/widget45.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget45.js",
+     "./src/widgets/widget44.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget44.js",
+     "./src/widgets/widget43.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget43.js",
+     "./src/widgets/widget42.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget42.js",
+     "./src/widgets/widget41.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget41.js",
+     "./src/widgets/widget40.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget40.js",
+     "./src/widgets/widget39.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget39.js",
+     "./src/widgets/widget38.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget38.js",
+     "./src/widgets/widget37.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget37.js",
+     "./src/widgets/widget36.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget36.js",
+     "./src/widgets/widget35.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget35.js",
+     "./src/widgets/widget34.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget34.js",
+     "./src/widgets/widget33.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget33.js",
+     "./src/widgets/widget32.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget32.js",
+     "./src/widgets/widget31.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget31.js",
+     "./src/widgets/widget30.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget30.js",
+     "./src/widgets/widget29.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget29.js",
+     "./src/widgets/widget28.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget28.js",
+     "./src/widgets/widget27.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget27.js",
+     "./src/widgets/widget26.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget26.js",
+     "./src/widgets/widget25.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget25.js",
+     "./src/widgets/widget24.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget24.js",
+     "./src/widgets/widget23.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget23.js",
+     "./src/widgets/widget22.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget22.js",
+     "./src/widgets/widget21.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget21.js",
+     "./src/widgets/widget20.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget20.js",
+     "./src/widgets/widget19.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget19.js",
+     "./src/widgets/widget18.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget18.js",
+     "./src/widgets/widget17.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget17.js",
+     "./src/widgets/widget16.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget16.js",
+     "./src/widgets/widget15.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget15.js",
+     "./src/widgets/widget14.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget14.js",
+     "./src/widgets/widget13.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget13.js",
+     "./src/widgets/widget12.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget12.js",
+     "./src/widgets/widget11.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget11.js",
+     "./src/widgets/widget10.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget10.js",
+     "./src/widgets/widget9.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget9.js",
+     "./src/widgets/widget8.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget8.js",
+     "./src/widgets/widget7.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget7.js",
+     "./src/widgets/widget6.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget6.js",
+     "./src/widgets/widget5.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget5.js",
+     "./src/widgets/widget4.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget4.js",
+     "./src/widgets/widget3.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget3.js",
+     "./src/widgets/widget2.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget2.js",
+     "./src/widgets/widget1.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget1.js",
+     "./src/widgets/widget0.js",
+     "harmony side effect evaluation"
+    ]
+   ]
+  },
+  "head": {
+   "entries": [],
+   "nodes": [
+    {
+     "name": "./src/index.js",
+     "size": 476,
+     "depth": 0,
+     "loaders": [],
+     "resource": "src/index.js"
+    },
+    {
+     "name": "./src/utils/date.js",
+     "size": 253,
+     "depth": 1,
+     "loaders": [],
+     "resource": "src/utils/date.js"
+    },
+    {
+     "name": "./src/widgets/widget59.js",
+     "size": 292,
+     "depth": 1,
+     "loaders": [],
+     "resource": "src/widgets/widget59.js"
+    },
+    {
+     "name": "./src/components/header.js",
+     "size": 150,
+     "depth": 1,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/components/header.js"
+    },
+    {
+     "name": "./src/components/footer.js",
+     "size": 98,
+     "depth": 1,
+     "loaders": [
+      "i18n-extract.js"
+     ],
+     "resource": "src/components/footer.js"
+    },
+    {
+     "name": "./src/widgets/widget58.js",
+     "size": 292,
+     "depth": 2,
+     "loaders": [],
+     "resource": "src/widgets/widget58.js"
+    },
+    {
+     "name": "./src/widgets/widget57.js",
+     "size": 292,
+     "depth": 3,
+     "loaders": [],
+     "resource": "src/widgets/widget57.js"
+    },
+    {
+     "name": "./src/widgets/widget56.js",
+     "size": 292,
+     "depth": 4,
+     "loaders": [],
+     "resource": "src/widgets/widget56.js"
+    },
+    {
+     "name": "./src/widgets/widget55.js",
+     "size": 292,
+     "depth": 5,
+     "loaders": [],
+     "resource": "src/widgets/widget55.js"
+    },
+    {
+     "name": "./src/widgets/widget54.js",
+     "size": 292,
+     "depth": 6,
+     "loaders": [],
+     "resource": "src/widgets/widget54.js"
+    },
+    {
+     "name": "./src/widgets/widget53.js",
+     "size": 292,
+     "depth": 7,
+     "loaders": [],
+     "resource": "src/widgets/widget53.js"
+    },
+    {
+     "name": "./src/widgets/widget52.js",
+     "size": 292,
+     "depth": 8,
+     "loaders": [],
+     "resource": "src/widgets/widget52.js"
+    },
+    {
+     "name": "./src/widgets/widget51.js",
+     "size": 292,
+     "depth": 9,
+     "loaders": [],
+     "resource": "src/widgets/widget51.js"
+    },
+    {
+     "name": "./src/widgets/widget50.js",
+     "size": 292,
+     "depth": 10,
+     "loaders": [],
+     "resource": "src/widgets/widget50.js"
+    },
+    {
+     "name": "./src/widgets/widget49.js",
+     "size": 292,
+     "depth": 11,
+     "loaders": [],
+     "resource": "src/widgets/widget49.js"
+    },
+    {
+     "name": "./src/widgets/widget48.js",
+     "size": 292,
+     "depth": 12,
+     "loaders": [],
+     "resource": "src/widgets/widget48.js"
+    },
+    {
+     "name": "./src/widgets/widget47.js",
+     "size": 292,
+     "depth": 13,
+     "loaders": [],
+     "resource": "src/widgets/widget47.js"
+    },
+    {
+     "name": "./src/widgets/widget46.js",
+     "size": 292,
+     "depth": 14,
+     "loaders": [],
+     "resource": "src/widgets/widget46.js"
+    },
+    {
+     "name": "./src/widgets/widget45.js",
+     "size": 292,
+     "depth": 15,
+     "loaders": [],
+     "resource": "src/widgets/widget45.js"
+    },
+    {
+     "name": "./src/widgets/widget44.js",
+     "size": 292,
+     "depth": 16,
+     "loaders": [],
+     "resource": "src/widgets/widget44.js"
+    },
+    {
+     "name": "./src/widgets/widget43.js",
+     "size": 292,
+     "depth": 17,
+     "loaders": [],
+     "resource": "src/widgets/widget43.js"
+    },
+    {
+     "name": "./src/widgets/widget42.js",
+     "size": 292,
+     "depth": 18,
+     "loaders": [],
+     "resource": "src/widgets/widget42.js"
+    },
+    {
+     "name": "./src/widgets/widget41.js",
+     "size": 292,
+     "depth": 19,
+     "loaders": [],
+     "resource": "src/widgets/widget41.js"
+    },
+    {
+     "name": "./src/widgets/widget40.js",
+     "size": 292,
+     "depth": 20,
+     "loaders": [],
+     "resource": "src/widgets/widget40.js"
+    },
+    {
+     "name": "./src/widgets/widget39.js",
+     "size": 292,
+     "depth": 21,
+     "loaders": [],
+     "resource": "src/widgets/widget39.js"
+    },
+    {
+     "name": "./src/widgets/widget38.js",
+     "size": 292,
+     "depth": 22,
+     "loaders": [],
+     "resource": "src/widgets/widget38.js"
+    },
+    {
+     "name": "./src/widgets/widget37.js",
+     "size": 292,
+     "depth": 23,
+     "loaders": [],
+     "resource": "src/widgets/widget37.js"
+    },
+    {
+     "name": "./src/widgets/widget36.js",
+     "size": 292,
+     "depth": 24,
+     "loaders": [],
+     "resource": "src/widgets/widget36.js"
+    },
+    {
+     "name": "./src/widgets/widget35.js",
+     "size": 292,
+     "depth": 25,
+     "loaders": [],
+     "resource": "src/widgets/widget35.js"
+    },
+    {
+     "name": "./src/widgets/widget34.js",
+     "size": 292,
+     "depth": 26,
+     "loaders": [],
+     "resource": "src/widgets/widget34.js"
+    },
+    {
+     "name": "./src/widgets/widget33.js",
+     "size": 292,
+     "depth": 27,
+     "loaders": [],
+     "resource": "src/widgets/widget33.js"
+    },
+    {
+     "name": "./src/widgets/widget32.js",
+     "size": 292,
+     "depth": 28,
+     "loaders": [],
+     "resource": "src/widgets/widget32.js"
+    },
+    {
+     "name": "./src/widgets/widget31.js",
+     "size": 292,
+     "depth": 29,
+     "loaders": [],
+     "resource": "src/widgets/widget31.js"
+    },
+    {
+     "name": "./src/widgets/widget30.js",
+     "size": 292,
+     "depth": 30,
+     "loaders": [],
+     "resource": "src/widgets/widget30.js"
+    },
+    {
+     "name": "./src/widgets/widget29.js",
+     "size": 292,
+     "depth": 31,
+     "loaders": [],
+     "resource": "src/widgets/widget29.js"
+    },
+    {
+     "name": "./src/widgets/widget28.js",
+     "size": 292,
+     "depth": 32,
+     "loaders": [],
+     "resource": "src/widgets/widget28.js"
+    },
+    {
+     "name": "./src/widgets/widget27.js",
+     "size": 292,
+     "depth": 33,
+     "loaders": [],
+     "resource": "src/widgets/widget27.js"
+    },
+    {
+     "name": "./src/widgets/widget26.js",
+     "size": 292,
+     "depth": 34,
+     "loaders": [],
+     "resource": "src/widgets/widget26.js"
+    },
+    {
+     "name": "./src/widgets/widget25.js",
+     "size": 292,
+     "depth": 35,
+     "loaders": [],
+     "resource": "src/widgets/widget25.js"
+    },
+    {
+     "name": "./src/widgets/widget24.js",
+     "size": 292,
+     "depth": 36,
+     "loaders": [],
+     "resource": "src/widgets/widget24.js"
+    },
+    {
+     "name": "./src/widgets/widget23.js",
+     "size": 292,
+     "depth": 37,
+     "loaders": [],
+     "resource": "src/widgets/widget23.js"
+    },
+    {
+     "name": "./src/widgets/widget22.js",
+     "size": 292,
+     "depth": 38,
+     "loaders": [],
+     "resource": "src/widgets/widget22.js"
+    },
+    {
+     "name": "./src/widgets/widget21.js",
+     "size": 292,
+     "depth": 39,
+     "loaders": [],
+     "resource": "src/widgets/widget21.js"
+    },
+    {
+     "name": "./src/widgets/widget20.js",
+     "size": 292,
+     "depth": 40,
+     "loaders": [],
+     "resource": "src/widgets/widget20.js"
+    },
+    {
+     "name": "./src/widgets/widget19.js",
+     "size": 292,
+     "depth": 41,
+     "loaders": [],
+     "resource": "src/widgets/widget19.js"
+    },
+    {
+     "name": "./src/widgets/widget18.js",
+     "size": 292,
+     "depth": 42,
+     "loaders": [],
+     "resource": "src/widgets/widget18.js"
+    },
+    {
+     "name": "./src/widgets/widget17.js",
+     "size": 292,
+     "depth": 43,
+     "loaders": [],
+     "resource": "src/widgets/widget17.js"
+    },
+    {
+     "name": "./src/widgets/widget16.js",
+     "size": 292,
+     "depth": 44,
+     "loaders": [],
+     "resource": "src/widgets/widget16.js"
+    },
+    {
+     "name": "./src/widgets/widget15.js",
+     "size": 292,
+     "depth": 45,
+     "loaders": [],
+     "resource": "src/widgets/widget15.js"
+    },
+    {
+     "name": "./src/widgets/widget14.js",
+     "size": 292,
+     "depth": 46,
+     "loaders": [],
+     "resource": "src/widgets/widget14.js"
+    },
+    {
+     "name": "./src/widgets/widget13.js",
+     "size": 292,
+     "depth": 47,
+     "loaders": [],
+     "resource": "src/widgets/widget13.js"
+    },
+    {
+     "name": "./src/widgets/widget12.js",
+     "size": 292,
+     "depth": 48,
+     "loaders": [],
+     "resource": "src/widgets/widget12.js"
+    },
+    {
+     "name": "./src/widgets/widget11.js",
+     "size": 292,
+     "depth": 49,
+     "loaders": [],
+     "resource": "src/widgets/widget11.js"
+    },
+    {
+     "name": "./src/widgets/widget10.js",
+     "size": 289,
+     "depth": 50,
+     "loaders": [],
+     "resource": "src/widgets/widget10.js"
+    },
+    {
+     "name": "./src/widgets/widget9.js",
+     "size": 285,
+     "depth": 51,
+     "loaders": [],
+     "resource": "src/widgets/widget9.js"
+    },
+    {
+     "name": "./src/widgets/widget8.js",
+     "size": 285,
+     "depth": 52,
+     "loaders": [],
+     "resource": "src/widgets/widget8.js"
+    },
+    {
+     "name": "./src/widgets/widget7.js",
+     "size": 285,
+     "depth": 53,
+     "loaders": [],
+     "resource": "src/widgets/widget7.js"
+    },
+    {
+     "name": "./src/widgets/widget6.js",
+     "size": 285,
+     "depth": 54,
+     "loaders": [],
+     "resource": "src/widgets/widget6.js"
+    },
+    {
+     "name": "./src/widgets/widget5.js",
+     "size": 285,
+     "depth": 55,
+     "loaders": [],
+     "resource": "src/widgets/widget5.js"
+    },
+    {
+     "name": "./src/widgets/widget4.js",
+     "size": 285,
+     "depth": 56,
+     "loaders": [],
+     "resource": "src/widgets/widget4.js"
+    },
+    {
+     "name": "./src/widgets/widget3.js",
+     "size": 285,
+     "depth": 57,
+     "loaders": [],
+     "resource": "src/widgets/widget3.js"
+    },
+    {
+     "name": "./src/widgets/widget2.js",
+     "size": 285,
+     "depth": 58,
+     "loaders": [],
+     "resource": "src/widgets/widget2.js"
+    },
+    {
+     "name": "./src/widgets/widget1.js",
+     "size": 285,
+     "depth": 59,
+     "loaders": [],
+     "resource": "src/widgets/widget1.js"
+    },
+    {
+     "name": "./src/widgets/widget0.js",
+     "size": 223,
+     "depth": 60,
+     "loaders": [],
+     "resource": "src/widgets/widget0.js"
+    }
+   ],
+   "edges": [
+    [
+     "./src/index.js",
+     "./src/utils/date.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/index.js",
+     "./src/widgets/widget59.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/index.js",
+     "./src/components/header.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/index.js",
+     "./src/components/footer.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget59.js",
+     "./src/widgets/widget58.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget58.js",
+     "./src/widgets/widget57.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget57.js",
+     "./src/widgets/widget56.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget56.js",
+     "./src/widgets/widget55.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget55.js",
+     "./src/widgets/widget54.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget54.js",
+     "./src/widgets/widget53.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget53.js",
+     "./src/widgets/widget52.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget52.js",
+     "./src/widgets/widget51.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget51.js",
+     "./src/widgets/widget50.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget50.js",
+     "./src/widgets/widget49.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget49.js",
+     "./src/widgets/widget48.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget48.js",
+     "./src/widgets/widget47.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget47.js",
+     "./src/widgets/widget46.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget46.js",
+     "./src/widgets/widget45.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget45.js",
+     "./src/widgets/widget44.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget44.js",
+     "./src/widgets/widget43.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget43.js",
+     "./src/widgets/widget42.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget42.js",
+     "./src/widgets/widget41.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget41.js",
+     "./src/widgets/widget40.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget40.js",
+     "./src/widgets/widget39.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget39.js",
+     "./src/widgets/widget38.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget38.js",
+     "./src/widgets/widget37.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget37.js",
+     "./src/widgets/widget36.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget36.js",
+     "./src/widgets/widget35.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget35.js",
+     "./src/widgets/widget34.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget34.js",
+     "./src/widgets/widget33.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget33.js",
+     "./src/widgets/widget32.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget32.js",
+     "./src/widgets/widget31.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget31.js",
+     "./src/widgets/widget30.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget30.js",
+     "./src/widgets/widget29.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget29.js",
+     "./src/widgets/widget28.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget28.js",
+     "./src/widgets/widget27.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget27.js",
+     "./src/widgets/widget26.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget26.js",
+     "./src/widgets/widget25.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget25.js",
+     "./src/widgets/widget24.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget24.js",
+     "./src/widgets/widget23.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget23.js",
+     "./src/widgets/widget22.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget22.js",
+     "./src/widgets/widget21.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget21.js",
+     "./src/widgets/widget20.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget20.js",
+     "./src/widgets/widget19.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget19.js",
+     "./src/widgets/widget18.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget18.js",
+     "./src/widgets/widget17.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget17.js",
+     "./src/widgets/widget16.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget16.js",
+     "./src/widgets/widget15.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget15.js",
+     "./src/widgets/widget14.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget14.js",
+     "./src/widgets/widget13.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget13.js",
+     "./src/widgets/widget12.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget12.js",
+     "./src/widgets/widget11.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget11.js",
+     "./src/widgets/widget10.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget10.js",
+     "./src/widgets/widget9.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget9.js",
+     "./src/widgets/widget8.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget8.js",
+     "./src/widgets/widget7.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget7.js",
+     "./src/widgets/widget6.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget6.js",
+     "./src/widgets/widget5.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget5.js",
+     "./src/widgets/widget4.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget4.js",
+     "./src/widgets/widget3.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget3.js",
+     "./src/widgets/widget2.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget2.js",
+     "./src/widgets/widget1.js",
+     "harmony side effect evaluation"
+    ],
+    [
+     "./src/widgets/widget1.js",
+     "./src/widgets/widget0.js",
+     "harmony side effect evaluation"
+    ]
+   ]
+  }
+ },
+ "findings": [
+  {
+   "id": "total",
+   "kind": "measured",
+   "severity": "improvement",
+   "title": "Builds got faster by −77 ms (-7.1%)",
+   "summary": "Median cold build: 1082 ms → 1005 ms; 95% interval for the change −159 ms to −56 ms, Mann–Whitney p=0.007 (7 vs 7 runs).",
+   "evidence": [],
+   "confidence": "high"
+  },
+  {
+   "id": "loaders:(none)",
+   "kind": "measured",
+   "severity": "improvement",
+   "title": "Loader chain changed on 62 modules",
+   "summary": "Their concurrency-adjusted build time went from 110 ms to 70 ms per build (−39 ms).",
+   "evidence": [
+    {
+     "text": "Loader chain: i18n-extract.js → (no loaders) (from module identifiers in both builds)."
+    },
+    {
+     "text": "Examples: ./src/index.js, ./src/utils/date.js, ./src/widgets/widget59.js, ./src/widgets/widget58.js"
+    },
+    {
+     "text": "The resolved module.rules differ between the two sides."
+    }
+   ],
+   "files": [
+    {
+     "path": "webpack.config.js",
+     "reason": "configuration changed",
+     "changed": "M"
+    }
+   ],
+   "modules": [
+    "./src/index.js",
+    "./src/utils/date.js",
+    "./src/widgets/widget59.js",
+    "./src/widgets/widget58.js",
+    "./src/widgets/widget57.js",
+    "./src/widgets/widget56.js",
+    "./src/widgets/widget55.js",
+    "./src/widgets/widget54.js",
+    "./src/widgets/widget53.js",
+    "./src/widgets/widget52.js",
+    "./src/widgets/widget51.js",
+    "./src/widgets/widget50.js",
+    "./src/widgets/widget49.js",
+    "./src/widgets/widget48.js",
+    "./src/widgets/widget47.js",
+    "./src/widgets/widget46.js",
+    "./src/widgets/widget45.js",
+    "./src/widgets/widget44.js",
+    "./src/widgets/widget43.js",
+    "./src/widgets/widget42.js",
+    "./src/widgets/widget41.js",
+    "./src/widgets/widget40.js",
+    "./src/widgets/widget39.js",
+    "./src/widgets/widget38.js",
+    "./src/widgets/widget37.js",
+    "./src/widgets/widget36.js",
+    "./src/widgets/widget35.js",
+    "./src/widgets/widget34.js",
+    "./src/widgets/widget33.js",
+    "./src/widgets/widget32.js",
+    "./src/widgets/widget31.js",
+    "./src/widgets/widget30.js",
+    "./src/widgets/widget29.js",
+    "./src/widgets/widget28.js",
+    "./src/widgets/widget27.js",
+    "./src/widgets/widget26.js",
+    "./src/widgets/widget25.js",
+    "./src/widgets/widget24.js",
+    "./src/widgets/widget23.js",
+    "./src/widgets/widget22.js",
+    "./src/widgets/widget21.js",
+    "./src/widgets/widget20.js",
+    "./src/widgets/widget19.js",
+    "./src/widgets/widget18.js",
+    "./src/widgets/widget17.js",
+    "./src/widgets/widget16.js",
+    "./src/widgets/widget15.js",
+    "./src/widgets/widget14.js",
+    "./src/widgets/widget13.js",
+    "./src/widgets/widget12.js"
+   ],
+   "suggestion": null,
+   "confidence": "high"
+  },
+  {
+   "id": "phase:make",
+   "kind": "measured",
+   "severity": "improvement",
+   "title": "phase \"make\" got faster by −60 ms",
+   "summary": "Measured from compiler hook timestamps across 7+7 builds.",
+   "evidence": [
+    {
+     "text": "Median 263 ms → 202 ms (−60 ms, 95% interval −77 ms to −49 ms)."
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hypothesis:make:rules",
+   "kind": "hypothesis",
+   "severity": "improvement",
+   "title": "Likely cause: config \"rules\" changed ([{\"test\":\"/\\\\.js$/\",\"loaders\":[\"loaders/i18n-extract.js\"]}] → [{\"test\":\"/\\\\.js$/\",\"include\":\"./src/components\",\"loaders\":[\"loaders/i18n-ext…)",
+   "summary": "The phase \"make\" changed by −60 ms and the resolved webpack option \"rules\" differs between the sides. BuildLens did not isolate this change, so treat it as a hypothesis; test it by reverting only this option.",
+   "evidence": [
+    {
+     "text": "Resolved option rules: [{\"test\":\"/\\\\.js$/\",\"loaders\":[\"loaders/i18n-extract.js\"]}] → [{\"test\":\"/\\\\.js$/\",\"include\":\"./src/components\",\"loaders\":[\"loaders/i18n-ext…"
+    },
+    {
+     "text": "phase \"make\": −60 ms"
+    }
+   ],
+   "files": [
+    {
+     "path": "webpack.config.js",
+     "reason": "configuration file changed",
+     "changed": "M"
+    }
+   ],
+   "suggestion": {
+    "text": "A module rule changed. Narrow the rule with include/exclude so the loader only runs where it is needed.",
+    "evidence": "module.rules differs between the sides."
+   },
+   "confidence": "medium"
+  },
+  {
+   "id": "memory",
+   "kind": "measured",
+   "severity": "improvement",
+   "title": "Peak memory fell by 13 MB",
+   "summary": "Median max RSS of the build process 144 MB → 131 MB.",
+   "evidence": [],
+   "confidence": "high"
+  }
+ ],
+ "verdict": "improvement",
+ "settings": {
+  "kinds": [
+   "cold"
+  ],
+  "runs": 7,
+  "warmup": 1,
+  "maxRuns": 7,
+  "timeoutMs": 600000,
+  "mode": null,
+  "forceFilesystemCache": false,
+  "interleaved": true,
+  "install": "auto",
+  "allowScripts": false,
+  "configPath": "webpack.config.js",
+  "command": "in-process webpack Node API, one fresh process per build (see docs/benchmark-methodology.md)",
+  "cachePolicy": "cold: isolated webpack cache directory deleted before every build; project's own cache setting kept (only its directory is isolated); loader caches outside webpack (e.g. babel-loader cacheDirectory in node_modules/.cache) are not cleared"
+ },
+ "buildlens": "0.1.0-beta.1",
+ "envWarnings": [],
+ "machine": {
+  "platform": "linux",
+  "arch": "x64",
+  "osRelease": "6.18.44-fc-v1252",
+  "osVersion": "#1 SMP PREEMPT_DYNAMIC @0",
+  "cpuModel": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "cpuCount": 4,
+  "availableParallelism": 4,
+  "totalMemMb": 16087,
+  "node": "v22.23.5"
+ },
+ "id": "cmp-20261207-072315-c790a0"
+}

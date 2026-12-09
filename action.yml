@@ -1,0 +1,96 @@
+name: BuildLens
+description: Benchmark the webpack build of two commits and explain the difference in the job summary.
+author: velutinous
+branding:
+  icon: activity
+  color: blue
+inputs:
+  base:
+    description: Baseline revision. Defaults to the pull request's base commit, else HEAD~1.
+    required: false
+    default: ''
+  head:
+    description: Revision to compare. "." means the checked-out working tree.
+    required: false
+    default: '.'
+  runs:
+    description: Measured builds per side.
+    required: false
+    default: '5'
+  max-runs:
+    description: Keep adding runs while the verdict is inconclusive, up to this many per side.
+    required: false
+    default: '10'
+  kind:
+    description: cold, warm or both.
+    required: false
+    default: cold
+  threshold-ms:
+    description: Minimum absolute change in ms to count as material.
+    required: false
+    default: '50'
+  threshold-pct:
+    description: Minimum relative change in % to count as material.
+    required: false
+    default: '3'
+  fail-on-regression:
+    description: Fail the step when the verdict is a regression.
+    required: false
+    default: 'false'
+  install:
+    description: Dependency install policy for the baseline worktree (auto, always, never or a command).
+    required: false
+    default: auto
+  working-directory:
+    description: Project directory (where webpack.config.* lives).
+    required: false
+    default: '.'
+  extra-args:
+    description: Extra arguments for `buildlens compare`, separated by spaces.
+    required: false
+    default: ''
+outputs:
+  verdict:
+    description: regression, improvement, no-material-change, inconclusive or insufficient-data.
+    value: ${{ steps.compare.outputs.verdict }}
+  delta-ms:
+    description: Change in median total build time, in ms.
+    value: ${{ steps.compare.outputs.delta-ms }}
+  report-dir:
+    description: Directory containing report.html, summary.md and comparison.json.
+    value: ${{ steps.compare.outputs.report-dir }}
+runs:
+  using: composite
+  steps:
+    - id: compare
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        BL_BASE: ${{ inputs.base || github.event.pull_request.base.sha }}
+        BL_HEAD: ${{ inputs.head }}
+        BL_RUNS: ${{ inputs.runs }}
+        BL_MAX_RUNS: ${{ inputs.max-runs }}
+        BL_KIND: ${{ inputs.kind }}
+        BL_TMS: ${{ inputs.threshold-ms }}
+        BL_TPCT: ${{ inputs.threshold-pct }}
+        BL_FAIL: ${{ inputs.fail-on-regression }}
+        BL_INSTALL: ${{ inputs.install }}
+        BL_EXTRA: ${{ inputs.extra-args }}
+      run: |
+        set -uo pipefail
+        base="${BL_BASE:-HEAD~1}"
+        out="${RUNNER_TEMP}/buildlens-report"
+        args=(compare "$base" "$BL_HEAD" --runs "$BL_RUNS" --max-runs "$BL_MAX_RUNS" --kind "$BL_KIND"
+              --threshold-ms "$BL_TMS" --threshold-pct "$BL_TPCT" --install "$BL_INSTALL"
+              --format markdown --out "$out" --no-save)
+        if [ "$BL_FAIL" = "true" ]; then args+=(--fail-on-regression); fi
+        # word-split extra args on purpose (documented as space separated)
+        if [ -n "$BL_EXTRA" ]; then read -r -a extra <<< "$BL_EXTRA"; args+=("${extra[@]}"); fi
+        node "$GITHUB_ACTION_PATH/bin/buildlens.js" "${args[@]}" > "$out.md"
+        code=$?
+        cat "$out.md" >> "$GITHUB_STEP_SUMMARY"
+        if [ -f "$out/comparison.json" ]; then
+          node -e 'const c=require(process.argv[1]); const t=c.metrics.find(m=>m.key==="wallMs")||{}; console.log("verdict="+c.verdict); console.log("delta-ms="+Math.round(t.delta||0));' "$out/comparison.json" >> "$GITHUB_OUTPUT"
+        fi
+        echo "report-dir=$out" >> "$GITHUB_OUTPUT"
+        exit $code

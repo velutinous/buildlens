@@ -1,0 +1,9 @@
+Bisection
+  f1323c8 baseline     1017 ms Initial app
+  6b3aa4c regressed    1466 ms Document the build
+  4bcf6d8 regressed    1460 ms Import date helpers from the utils barrel
+  e457c48 ok           1005 ms Add header component
+
+First observed regression: 4bcf6d8 Import date helpers from the utils barrel
+  under: 5-10 cold builds per commit interleaved with the good commit (+1 warm-up), threshold 50 ms and 3%, alpha 0.05, webpack Node API in fresh processes; a probe is "regressed" when the 95% interval of its change vs good lies above +224 ms (half the endpoint regression)
+wrote docs/demo/7-bisect

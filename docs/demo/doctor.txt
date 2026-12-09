@@ -1,0 +1,7 @@
+BuildLens 0.1.0-beta.1 doctor
+  ok   Node v22.23.5
+  ok   Intel(R) Xeon(R) Processor @ 2.10GHz x4, 16087 MB RAM, linux/x64
+  ok   git repository at <demo repo>
+  ok   webpack config: webpack.config.js
+  ok   webpack 5.113.0
+  ok   load average 1.3

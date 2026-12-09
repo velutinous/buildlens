@@ -1,0 +1,8 @@
+f1323c8 Initial app
+e457c48 Add header component
+4bcf6d8 Import date helpers from the utils barrel
+11bfceb Add footer component
+6b3aa4c Document the build
+a0e4fb3 Run the i18n extraction loader on all JS
+a7c921c Import formatDate directly
+950ac6b Limit the i18n loader to components

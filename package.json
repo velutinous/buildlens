@@ -1,0 +1,60 @@
+{
+  "name": "buildlens",
+  "version": "0.1.0-beta.1",
+  "description": "Find and explain webpack build-time changes between commits: controlled benchmarks, trace capture, statistical comparison, dependency-graph diffs and bounded bisection.",
+  "type": "module",
+  "bin": {
+    "buildlens": "bin/buildlens.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "action.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\"",
+    "test:unit": "node --test \"test/unit/*.test.js\"",
+    "lint": "node scripts/lint.mjs",
+    "demo": "node examples/make-demo-repo.mjs"
+  },
+  "peerDependencies": {
+    "webpack": "^5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "webpack": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "webpack": "5.113.0"
+  },
+  "keywords": [
+    "webpack",
+    "build-performance",
+    "benchmark",
+    "profiling",
+    "regression",
+    "bisect",
+    "trace",
+    "ci"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/velutinous/buildlens.git"
+  },
+  "homepage": "https://github.com/velutinous/buildlens#readme",
+  "bugs": "https://github.com/velutinous/buildlens/issues",
+  "license": "MIT",
+  "author": "velutinous"
+}

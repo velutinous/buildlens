@@ -1,0 +1,42 @@
+BuildLens comparison (cold builds, webpack)
+  base  f1323c8  Initial app
+  head  950ac6b  Limit the i18n loader to components
+  7 + 7 measured builds, interleaved; thresholds 50 ms and 3%
+
+Verdict: inconclusive
+
+Metrics  (median, robust spread, change, 95% interval)
+  Total build (process wall time)          955 ms    ±5.0%   → 1003 ms   ±3.0%   +48 ms     [-14 ms, +99 ms]
+  Compilation (run to done)                498 ms    ±6.7%   → 543 ms    ±7.6%   +45 ms     [+4 ms, +96 ms]
+  Load webpack                             2 ms      ±11.9%  → 3 ms      ±21.7%  +0 ms      [-1 ms, +1 ms]
+  Load config                              1 ms      ±20.8%  → 1 ms      ±15.1%  +0 ms      [-0 ms, +0 ms]
+  Create compiler (incl. cache restore)    246 ms    ±7.4%   → 245 ms    ±7.6%   -1 ms      [-50 ms, +28 ms]
+  Persist cache on close                   112 ms    ±7.1%   → 123 ms    ±12.7%  +11 ms     [-6 ms, +24 ms]
+  User CPU time                            1115 ms   ±4.6%   → 1166 ms   ±2.1%   +51 ms     [-24 ms, +130 ms]
+  System CPU time                          151 ms    ±6.5%   → 155 ms    ±25.0%  +4 ms      [-30 ms, +37 ms]
+  Peak memory (max RSS, MB)                129 MB    ±0.1%   → 131 MB    ±0.3%   +2 MB      [2, 3]
+
+Phases  (compiler hook timestamps; nested phases overlap their parents)
+  compile                  488 ms    → 534 ms    +46 ms
+  make                     188 ms    → 211 ms    +23 ms
+  finish-modules           6 ms      → 7 ms      +1 ms
+  seal                     266 ms    → 297 ms    +31 ms
+  optimize-dependencies    5 ms      → 6 ms      +1 ms
+  optimize                 9 ms      → 12 ms     +3 ms
+  ids                      1 ms      → 1 ms      -0 ms
+  code-generation          20 ms     → 28 ms     +8 ms
+  hash                     3 ms      → 3 ms      +0 ms
+  process-assets           211 ms    → 217 ms    +6 ms
+  emit                     4 ms      → 4 ms      -0 ms
+    assets:optimize-size   208 ms    → 214 ms    +6 ms
+    assets:optimize-hash   3 ms      → 3 ms      +0 ms
+
+Persistent cache  (observed lookups)
+  hits 0/190 → 0/197; modules rebuilt 62 → 64
+
+Dependency graph  +2 / -0 modules, +2 / -0 edges
+
+Findings
+  none beyond the headline
+
+Report: docs/demo/5-end-to-end/report.html

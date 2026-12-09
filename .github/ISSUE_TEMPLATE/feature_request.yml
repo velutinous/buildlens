@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest a measurement, analysis, adapter or report improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What build-performance question can't you answer today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposal
+      description: What should BuildLens measure or show? Where would the data come from (which hook, file or API)?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you tried

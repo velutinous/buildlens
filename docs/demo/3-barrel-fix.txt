@@ -1,0 +1,52 @@
+BuildLens comparison (cold builds, webpack)
+  base  a0e4fb3  Run the i18n extraction loader on all JS
+  head  a7c921c  Import formatDate directly
+  7 + 7 measured builds, interleaved; thresholds 50 ms and 3%
+
+Verdict: IMPROVEMENT
+
+Metrics  (median, robust spread, change, 95% interval)
+  Total build (process wall time)          1923 ms   ±0.8%   → 1006 ms   ±5.9%   -917 ms    [-959 ms, -840 ms]
+  Compilation (run to done)                1406 ms   ±3.8%   → 564 ms    ±9.9%   -842 ms    [-919 ms, -741 ms]
+  Load webpack                             2 ms      ±2.4%   → 3 ms      ±6.8%   +1 ms      [+0 ms, +1 ms]
+  Load config                              0 ms      ±15.1%  → 1 ms      ±24.7%  +0 ms      [-0 ms, +0 ms]
+  Create compiler (incl. cache restore)    235 ms    ±5.4%   → 250 ms    ±13.6%  +15 ms     [-23 ms, +60 ms]
+  Persist cache on close                   168 ms    ±6.7%   → 113 ms    ±5.1%   -55 ms     [-63 ms, -32 ms]
+  User CPU time                            2302 ms   ±2.1%   → 1216 ms   ±5.1%   -1086 ms   [-1137 ms, -1010 ms]
+  System CPU time                          277 ms    ±5.5%   → 162 ms    ±3.2%   -115 ms    [-126 ms, -76 ms]
+  Peak memory (max RSS, MB)                165 MB    ±0.3%   → 145 MB    ±0.4%   -21 MB     [-21, -19]
+
+Phases  (compiler hook timestamps; nested phases overlap their parents)
+  compile                  1397 ms   → 554 ms    -843 ms
+  make                     1015 ms   → 240 ms    -775 ms
+  finish-modules           32 ms     → 6 ms      -26 ms
+  seal                     308 ms    → 280 ms    -28 ms
+  optimize-dependencies    11 ms     → 4 ms      -6 ms
+  optimize                 11 ms     → 10 ms     -1 ms
+  ids                      1 ms      → 1 ms      -0 ms
+  code-generation          19 ms     → 21 ms     +1 ms
+  hash                     3 ms      → 3 ms      -0 ms
+  process-assets           236 ms    → 227 ms    -9 ms
+  emit                     4 ms      → 4 ms      -0 ms
+    assets:optimize-size   232 ms    → 223 ms    -9 ms
+    assets:optimize-hash   4 ms      → 3 ms      -1 ms
+
+Persistent cache  (observed lookups)
+  hits 0/1400 → 0/197; modules rebuilt 465 → 64
+
+Dependency graph  +0 / -401 modules, +0 / -402 edges
+
+Findings
+  ▼ 401 module(s) left the graph [measured]
+    Modules no longer built in the candidate accounted for 479 ms of concurrency-adjusted build time in the baseline.
+    - Examples: ./src/utils/index.js, ./src/utils/icons/icon000.js, ./src/utils/icons/icon001.js, ./src/utils/icons/icon002.js, ./src/utils/icons/icon003.js
+  ▼ phase "make" got faster by −775 ms [measured]
+    Measured from compiler hook timestamps across 7+7 builds.
+    - Median 1015 ms → 240 ms (−775 ms, 95% interval −799 ms to −718 ms).
+  ▼ phase "finish-modules" got faster by −26 ms [measured]
+    Measured from compiler hook timestamps across 7+7 builds.
+    - Median 32 ms → 6 ms (−26 ms, 95% interval −30 ms to −24 ms).
+  ▼ Peak memory fell by 21 MB [measured]
+    Median max RSS of the build process 165 MB → 145 MB.
+
+Report: docs/demo/3-barrel-fix/report.html

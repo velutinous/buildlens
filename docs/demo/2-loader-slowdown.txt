@@ -1,0 +1,57 @@
+BuildLens comparison (cold builds, webpack)
+  base  6b3aa4c  Document the build
+  head  a0e4fb3  Run the i18n extraction loader on all JS
+  7 + 7 measured builds, interleaved; thresholds 50 ms and 3%
+
+Verdict: REGRESSION
+
+Metrics  (median, robust spread, change, 95% interval)
+  Total build (process wall time)          1545 ms   ±6.5%   → 2137 ms   ±5.9%   +592 ms    [+431 ms, +697 ms]
+  Compilation (run to done)                1023 ms   ±7.2%   → 1498 ms   ±5.0%   +475 ms    [+449 ms, +656 ms]
+  Load webpack                             2 ms      ±4.5%   → 3 ms      ±16.4%  +1 ms      [-0 ms, +1 ms]
+  Load config                              0 ms      ±12.6%  → 1 ms      ±20.3%  +0 ms      [-0 ms, +0 ms]
+  Create compiler (incl. cache restore)    261 ms    ±9.2%   → 276 ms    ±2.9%   +15 ms     [-3 ms, +47 ms]
+  Persist cache on close                   172 ms    ±5.3%   → 175 ms    ±15.5%  +3 ms      [-17 ms, +31 ms]
+  User CPU time                            1928 ms   ±7.3%   → 2594 ms   ±4.3%   +667 ms    [+462 ms, +783 ms]
+  System CPU time                          253 ms    ±6.5%   → 268 ms    ±16.1%  +14 ms     [-32 ms, +53 ms]
+  Peak memory (max RSS, MB)                157 MB    ±0.3%   → 165 MB    ±0.3%   +8 MB      [7, 8]
+
+Phases  (compiler hook timestamps; nested phases overlap their parents)
+  compile                  1015 ms   → 1486 ms   +471 ms
+  make                     588 ms    → 1085 ms   +497 ms
+  finish-modules           34 ms     → 35 ms     +1 ms
+  seal                     344 ms    → 349 ms    +5 ms
+  optimize-dependencies    12 ms     → 11 ms     -1 ms
+  optimize                 11 ms     → 12 ms     +1 ms
+  ids                      2 ms      → 2 ms      -0 ms
+  code-generation          29 ms     → 19 ms     -10 ms
+  hash                     4 ms      → 4 ms      -1 ms
+  process-assets           251 ms    → 278 ms    +28 ms
+  emit                     4 ms      → 4 ms      +1 ms
+    assets:optimize-size   247 ms    → 274 ms    +27 ms
+    assets:optimize-hash   3 ms      → 4 ms      +1 ms
+
+Persistent cache  (observed lookups)
+  hits 0/1399 → 0/1400; modules rebuilt 465 → 465
+
+Dependency graph  +0 / -0 modules, +0 / -0 edges
+
+Findings
+  ▲ 465 modules now run through i18n-extract.js [measured]
+    Their concurrency-adjusted build time went from 225 ms to 602 ms per build (+377 ms).
+    - Loader chain: (no loaders) → i18n-extract.js (from module identifiers in both builds).
+    - Examples: ./src/index.js, ./src/utils/date.js, ./src/widgets/widget59.js, ./src/components/header.js
+    - The resolved module.rules differ between the two sides.
+    file: webpack.config.js (M in diff)
+    suggestion: Limit the rule that adds i18n-extract.js with include/exclude so it only runs on the files that need it, and check the loader itself for expensive work.
+  ▲ phase "make" got slower by +497 ms [measured]
+    Measured from compiler hook timestamps across 7+7 builds.
+    - Median 588 ms → 1085 ms (+497 ms, 95% interval +446 ms to +635 ms).
+  ▲ Likely cause: config "rules" changed ([] → [{"test":"/\\.js$/","loaders":["loaders/i18n-extract.js"]}]) [hypothesis]
+    The phase "make" changed by +497 ms and the resolved webpack option "rules" differs between the sides. BuildLens did not isolate this change, so treat it as a hypothesis; test it by reverting only this option.
+    - Resolved option rules: [] → [{"test":"/\\.js$/","loaders":["loaders/i18n-extract.js"]}]
+    - phase "make": +497 ms
+    file: webpack.config.js (M in diff)
+    suggestion: A module rule changed. Narrow the rule with include/exclude so the loader only runs where it is needed.
+
+Report: docs/demo/2-loader-slowdown/report.html
