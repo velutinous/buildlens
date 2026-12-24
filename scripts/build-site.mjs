@@ -94,7 +94,7 @@ ol.hist{color:var(--muted);font-size:14px}footer{margin-top:60px;color:var(--mut
 <p><a href="https://github.com/velutinous/buildlens">Source, install and docs on GitHub</a></p>
 ${fs.existsSync(path.join(out, 'demo.mp4')) ? '<p><video class="shot" src="demo.mp4" controls muted playsinline preload="metadata" aria-label="Recording: clicking through the BuildLens report for the barrel import slowdown"></video></p><p class="what">Recording of the real report for the first comparison below: findings, trace timeline, metrics, modules, dependency changes, cache and conditions.</p>' : ''}
 ${fs.existsSync(path.join(out, 'screenshot-terminal.png')) ? '<h2>In the terminal</h2><p><img class="shot" src="screenshot-terminal.png" alt="Terminal output of buildlens compare for the barrel import slowdown"></p>' : ''}
-<h2>Six comparisons on the demo project</h2>
+<h2>${rows.length} comparisons on the demo project</h2>
 <div class="grid">${rows.map(card).join('')}</div>
 ${bisectTxt ? `<h2>Bisection</h2><p>Finding the first commit with the regression between the first commit and the loader slowdown, every probe interleaved with the good commit${fs.existsSync(path.join(out, 'reports', '7-bisect.html')) ? ' (<a href="reports/7-bisect.html">report</a>)' : ''}:</p><pre>${esc(bisectTxt.trim())}</pre>` : ''}
 <h2>How these numbers were produced</h2>
